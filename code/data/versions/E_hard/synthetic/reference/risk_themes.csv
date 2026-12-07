@@ -1,0 +1,6 @@
+theme_id,name,description,appetite
+RT-EXTFRAUD,External Fraud,"Unauthorised transactions, account takeover, and card fraud",Low
+RT-AVAIL,Service Availability & Resilience,"Outages, latency degradation, and capacity exhaustion",Low
+RT-TPV,Third-Party Dependency,"Vendor outages, SLA breaches, and upstream service failures",Medium
+RT-CHANGE,Change & Release Management,Defective software releases and misconfigurations,Medium
+RT-DATA,Processing Accuracy & Data Integrity,"Ledger consistency, reconciliation accuracy, and posting integrity",Low
