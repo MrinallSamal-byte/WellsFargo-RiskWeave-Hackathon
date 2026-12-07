@@ -38,6 +38,15 @@ _FALLBACK_HTML = """<!doctype html>
 </html>"""
 
 
+class _HashedAssets(StaticFiles):
+    """Built files carry a content hash in their name, so browsers and CDNs may keep them."""
+
+    def file_response(self, *args, **kwargs):
+        response = super().file_response(*args, **kwargs)
+        response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+        return response
+
+
 def create_app(settings_override: Settings | None = None) -> FastAPI:
     """Create and configure the RiskWeave FastAPI application."""
     settings = settings_override or get_settings()
@@ -147,7 +156,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
     assets_dir = dist_dir / "assets"
     if dist_dir.exists() and index_file.exists():
         if assets_dir.exists():
-            app.mount("/assets", StaticFiles(directory=str(assets_dir)), name="spa-assets")
+            app.mount("/assets", _HashedAssets(directory=str(assets_dir)), name="spa-assets")
 
         @app.get("/", include_in_schema=False)
         async def spa_root() -> FileResponse:

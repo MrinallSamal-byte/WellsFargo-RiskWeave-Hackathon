@@ -59,7 +59,7 @@ export function computeTimeline(sim?: SimState) {
   const start = sim?.start ? Date.parse(sim.start) : NaN;
   const end = sim?.end ? Date.parse(sim.end) : NaN;
   const now = sim?.now ? Date.parse(sim.now) : NaN;
-  const totalDays = Number.isFinite(start) && Number.isFinite(end) ? Math.floor((end - start) / DAY_MS) + 1 : 70;
+  const totalDays = Number.isFinite(start) && Number.isFinite(end) ? Math.floor((end - start) / DAY_MS) + 1 : 90;
   // Day N means N full days have been replayed: the clock then stands at 00:00 on the next date.
   let day = Number.isFinite(start) && Number.isFinite(now) ? Math.round((now - start) / DAY_MS) : sim?.tick_count ?? 0;
   day = Math.max(0, Math.min(totalDays, day));
