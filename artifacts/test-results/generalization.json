@@ -1,0 +1,576 @@
+[
+  {
+    "group": "New random seed",
+    "name": "seed 1",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 7.5,
+    "novel_raised": 5,
+    "novel_off_story": 3,
+    "verdicts": {
+      "SCN-1": "EARLY",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 2",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 8.0,
+    "novel_raised": 3,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "EARLY",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 3",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.0,
+    "novel_raised": 6,
+    "novel_off_story": 5,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 4",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 7.5,
+    "novel_raised": 4,
+    "novel_off_story": 3,
+    "verdicts": {
+      "SCN-1": "EARLY",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 5",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 8.0,
+    "novel_raised": 3,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "EARLY",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 6",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 5,
+    "novel_off_story": 2,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 8",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 7.5,
+    "novel_raised": 2,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "EARLY",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 9",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 7.5,
+    "novel_raised": 5,
+    "novel_off_story": 4,
+    "verdicts": {
+      "SCN-1": "EARLY",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 10",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 6,
+    "novel_off_story": 5,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "New random seed",
+    "name": "seed 11",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 4,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "Risks start later",
+    "name": "7 days later",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 4.5,
+    "novel_raised": 2,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "Risks start later",
+    "name": "14 days later",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 6.0,
+    "novel_raised": 5,
+    "novel_off_story": 4,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "EARLY",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "Risks start later",
+    "name": "21 days later",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 6.0,
+    "novel_raised": 5,
+    "novel_off_story": 3,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "EARLY",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "Different noise level",
+    "name": "noise x0.5",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 5,
+    "novel_off_story": 3,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "Different noise level",
+    "name": "noise x1.5",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 6,
+    "novel_off_story": 5,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "Different noise level",
+    "name": "noise x2.0",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 7,
+    "novel_off_story": 6,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no TELEMETRY",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 4.5,
+    "novel_raised": 2,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "MISS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no SECURITY_ALERT",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.0,
+    "novel_raised": 1,
+    "novel_off_story": 0,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no COMPLAINT",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 2,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no INCIDENT",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 4.5,
+    "novel_raised": 2,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "MISS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no DEFECT",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.0,
+    "novel_raised": 2,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no CHANGE",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.0,
+    "novel_raised": 3,
+    "novel_off_story": 2,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no KRI",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 3,
+    "novel_off_story": 2,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "MISS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no CONTROL_TEST",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 4.0,
+    "novel_raised": 3,
+    "novel_off_story": 2,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no ISSUE",
+    "passed": 4,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 3,
+    "novel_off_story": 2,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "MISS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no ORE",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 2,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "One source removed",
+    "name": "no BUSINESS_EVENT",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 7,
+    "novel_off_story": 6,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "All IDs renamed",
+    "name": "renamed IDs",
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_days": 5.5,
+    "novel_raised": 3,
+    "novel_off_story": 2,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "No real risk",
+    "name": "null, seed 1",
+    "passed": 1,
+    "total": 1,
+    "false_alerts": 0,
+    "mean_lead_days": null,
+    "novel_raised": 0,
+    "novel_off_story": 0,
+    "verdicts": {
+      "SCN-3": "CORRECT_NO_ALERT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "No real risk",
+    "name": "null, seed 2",
+    "passed": 1,
+    "total": 1,
+    "false_alerts": 0,
+    "mean_lead_days": null,
+    "novel_raised": 1,
+    "novel_off_story": 1,
+    "verdicts": {
+      "SCN-3": "CORRECT_NO_ALERT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "No real risk",
+    "name": "null, seed 3",
+    "passed": 1,
+    "total": 1,
+    "false_alerts": 0,
+    "mean_lead_days": null,
+    "novel_raised": 3,
+    "novel_off_story": 3,
+    "verdicts": {
+      "SCN-3": "CORRECT_NO_ALERT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "No real risk",
+    "name": "null, seed 4",
+    "passed": 1,
+    "total": 1,
+    "false_alerts": 0,
+    "mean_lead_days": null,
+    "novel_raised": 2,
+    "novel_off_story": 2,
+    "verdicts": {
+      "SCN-3": "CORRECT_NO_ALERT"
+    },
+    "noise_checks_failed": []
+  },
+  {
+    "group": "No real risk",
+    "name": "null, seed 5",
+    "passed": 1,
+    "total": 1,
+    "false_alerts": 0,
+    "mean_lead_days": null,
+    "novel_raised": 0,
+    "novel_off_story": 0,
+    "verdicts": {
+      "SCN-3": "CORRECT_NO_ALERT"
+    },
+    "noise_checks_failed": []
+  }
+]
