@@ -1,0 +1,135 @@
+version: 1
+risk_themes:
+  - id: RT-EXTFRAUD
+    name: External Fraud
+    description: Unauthorised transactions, account takeover, credential abuse, and card fraud
+    appetite: Low
+  - id: RT-AVAIL
+    name: Service Availability & Resilience
+    description: Service outages, latency spikes, connection pool exhaustion, and DDoS degradation
+    appetite: Low
+  - id: RT-TPV
+    name: Third-Party Dependency
+    description: Vendor outages, SLA breaches, and upstream service degradation
+    appetite: Medium
+  - id: RT-CHANGE
+    name: Change & Release Management
+    description: Defective software releases, hotfixes, and configuration regressions
+    appetite: Medium
+  - id: RT-DATA
+    name: Processing Accuracy & Data Integrity
+    description: Ledger reconciliation breaks, posting accuracy, and settlement integrity
+    appetite: Low
+
+failure_modes:
+  - id: FM-ATO
+    theme_id: RT-EXTFRAUD
+    name: Account Takeover
+    description: Account takeover enabled by weakened authentication, device binding, or fraud velocity rules leading to unauthorised P2P transfers
+    keywords:
+      - account takeover
+      - credential stuffing
+      - device binding
+      - device identifier
+      - empty deviceid
+      - step-up authentication
+      - one time passcode
+      - email fallback
+      - unrecognised transfer
+      - unauthorised transfer
+      - new device login
+      - impossible travel
+      - velocity rule
+      - fraud alert triage
+      - password changed
+      - otp delivery
+      - otp_delivery_success_pct
+      - device_fp_null_rate_pct
+      - failed_login_rate
+      - mobile login
+    typical_signals: [SECURITY_ALERT, CONTROL_TEST, DEFECT, COMPLAINT, ORE, ISSUE, KRI]
+
+  - id: FM-CNP
+    theme_id: RT-EXTFRAUD
+    name: Card-Not-Present Fraud
+    description: Card-not-present fraud driven by automated card testing, BIN enumeration attacks, or CVV validation probes
+    keywords:
+      - card testing
+      - bin attack
+      - bin enumeration
+      - card not present
+      - declined cvv
+      - many small authorisations
+      - merchant check
+    typical_signals: [SECURITY_ALERT, COMPLAINT, ORE, KRI]
+
+  - id: FM-CAP
+    theme_id: RT-AVAIL
+    name: Capacity Exhaustion
+    description: Capacity exhaustion and resource saturation causing database connection pool depletion, 504 timeouts, elevated latency, and failed payments
+    keywords:
+      - connection pool
+      - db pool utilization
+      - saturation
+      - pool exhausted
+      - gateway timeout
+      - 504 timeout
+      - latency p95
+      - autoscaling
+      - throttling
+      - retry bursts
+      - queue depth
+      - capacity model
+      - payment failed
+      - stuck pending
+      - request count
+      - error rate
+      - cpu saturation
+    typical_signals: [ANOMALY_EPISODE, INCIDENT, CONTROL_TEST, CHANGE, KRI, DEFECT, COMPLAINT]
+
+  - id: FM-CHG
+    theme_id: RT-CHANGE
+    name: Defective Change or Release
+    description: Defective software release, deployment, or configuration change causing production regression or rollback
+    keywords:
+      - release
+      - deployment
+      - hotfix
+      - config change
+      - regression
+      - rolled back
+      - post implementation review
+      - sdk integration
+      - middleware
+    typical_signals: [CHANGE, DEFECT, INCIDENT, KRI]
+
+  - id: FM-TPV
+    theme_id: RT-TPV
+    name: Third-Party Vendor Degradation
+    description: Degradation, upstream latency, or outage of a critical third-party vendor impacting card tokenisation or messaging
+    keywords:
+      - vendor
+      - third party
+      - sla breach
+      - tokenisation
+      - token call error
+      - provider outage
+      - upstream latency
+      - vendor notice
+      - vendor latency
+      - upstream error
+    typical_signals: [KRI, INCIDENT, BUSINESS_EVENT, CONTROL_TEST, ISSUE]
+
+  - id: FM-DDOS
+    theme_id: RT-AVAIL
+    name: Volumetric or Application DDoS
+    description: Volumetric or application-layer automated bot flood degrading edge availability and rate limits
+    keywords:
+      - ddos
+      - bot flood
+      - bot traffic
+      - waf block
+      - rate limit
+      - edge saturation
+      - scraper spike
+    typical_signals: [SECURITY_ALERT, INCIDENT]
