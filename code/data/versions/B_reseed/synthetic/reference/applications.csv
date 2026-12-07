@@ -1,0 +1,12 @@
+app_id,name,criticality,tier,owner_ou,notes
+APP-MOB,Mobile Banking App,1,tier-1,OU-DPO,uses device-fingerprint SDK
+APP-WEB,Online Banking Web,2,tier-1,OU-DPO,retail web portal
+APP-IAM,Identity & Authentication Service,1,tier-0,OU-CSO,step-up OTP
+APP-FRD,Fraud Decisioning Engine,1,tier-0,OU-FRO,rules + model
+APP-P2P,P2P Transfer Service,1,tier-1,OU-DPO,real-time transfers
+APP-PGW,Payment Gateway,1,tier-0,OU-PLE,DB connection pool
+APP-CRD,Card Processing Service,1,tier-1,OU-DPO,tokenisation via vendor
+APP-LDG,Ledger & Settlement,1,tier-0,OU-FIN,nightly + intraday postings
+APP-NTF,Notification Service,3,tier-2,OU-PLE,SMS/email/push
+APP-MKT,Marketing Campaign Platform,4,tier-3,OU-CXS,campaigns and promos
+APP-CRM,Customer Support CRM,3,tier-2,OU-CXS,complaints system of record

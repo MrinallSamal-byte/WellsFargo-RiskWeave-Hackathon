@@ -1,0 +1,7 @@
+process_id,name,criticality
+PRC-LOGIN,Customer authentication,1
+PRC-P2P,P2P transfers,1
+PRC-CARD,Card payment authorisation,1
+PRC-SETTLE,Settlement & reconciliation,1
+PRC-DISPUTE,Disputes & refunds,2
+PRC-PROMO,Promotions & campaigns,4

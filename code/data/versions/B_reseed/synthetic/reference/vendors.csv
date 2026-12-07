@@ -1,0 +1,5 @@
+vendor_id,name,service,criticality
+VND-SMS,SwiftText Messaging,SMS/OTP delivery,1
+VND-TKV,VaultCore Tokenization,Card tokenisation,1
+VND-DSL,DeviceSig Labs,Device-fingerprint SDK,2
+VND-CLD,NimbusCloud Hosting,Cloud infrastructure,1
