@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-rw-bg text-rw-ink font-sans;
+  }
+  code,
+  pre,
+  .font-mono {
+    font-feature-settings: "zero" 1;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-indigo-500/60 ring-offset-1;
+  }
+  ::selection {
+    @apply bg-indigo-100;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-lg border border-rw-border;
+  }
+  .card-subtle {
+    @apply bg-rw-surface rounded-lg border border-rw-border;
+  }
+  .card-pad {
+    @apply p-4 sm:p-5;
+  }
+  .section-title {
+    @apply text-[13px] font-semibold tracking-[-0.01em] text-slate-900 flex items-center gap-2;
+  }
+  .muted {
+    @apply text-slate-500;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors
+      disabled:opacity-45 disabled:cursor-not-allowed whitespace-nowrap select-none;
+  }
+  .btn-primary {
+    @apply btn bg-rw-nav text-white hover:bg-rw-navhover;
+  }
+  .btn-accent {
+    @apply btn bg-rw-accent text-white hover:bg-indigo-700;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 hover:border-slate-400;
+  }
+  .btn-ghost {
+    @apply btn text-slate-600 hover:bg-slate-100 hover:text-slate-900;
+  }
+  .btn-danger {
+    @apply btn bg-rose-600 text-white hover:bg-rose-700 shadow-sm;
+  }
+  .btn-success {
+    @apply btn bg-emerald-600 text-white hover:bg-emerald-700 shadow-sm;
+  }
+  .btn-icon {
+    @apply btn px-2;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 placeholder:text-slate-400
+      focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 transition;
+  }
+  .select {
+    @apply input pr-8 cursor-pointer;
+  }
+  .label {
+    @apply block text-[11px] font-medium text-slate-600 mb-1;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[11px] font-medium border;
+  }
+  .chip-slate {
+    @apply chip bg-slate-50 text-slate-700 border-slate-200;
+  }
+  .chip-mono {
+    @apply chip-slate font-mono;
+  }
+
+  .table-wrap {
+    @apply overflow-x-auto -mx-4 sm:-mx-5;
+  }
+  .data-table {
+    @apply w-full text-xs text-left;
+  }
+  .data-table thead th {
+    @apply sticky top-0 z-[1] bg-slate-100 px-3 py-2 text-[11px] font-semibold text-slate-600 border-y border-slate-200 first:pl-4 sm:first:pl-5 last:pr-4 sm:last:pr-5;
+  }
+  .data-table tbody td {
+    @apply px-3 py-2.5 align-middle border-b border-slate-100 first:pl-4 sm:first:pl-5 last:pr-4 sm:last:pr-5;
+  }
+  .data-table tbody tr {
+    @apply transition-colors hover:bg-slate-50;
+  }
+
+  .tab {
+    @apply relative px-3 py-2.5 text-xs font-medium text-slate-500 hover:text-slate-900 transition whitespace-nowrap;
+  }
+  .tab-active {
+    @apply text-slate-900 after:absolute after:inset-x-2 after:-bottom-px after:h-0.5 after:rounded-full after:bg-indigo-600;
+  }
+
+  .kbd {
+    @apply inline-flex items-center rounded border border-slate-300 bg-white px-1.5 py-px font-mono text-[10px] text-slate-500 shadow-[0_1px_0_rgba(0,0,0,0.08)];
+  }
+
+  .skeleton {
+    @apply animate-pulse2 rounded bg-slate-200/70;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(100, 116, 139, 0.35) transparent;
+  }
+}
+
+@media print {
+  .rw-shell-aside,
+  .rw-shell-header,
+  .rw-shell-footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .card {
+    break-inside: avoid;
+    border-color: #cbd5e1 !important;
+  }
+}
