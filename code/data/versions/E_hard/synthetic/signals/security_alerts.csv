@@ -1,0 +1,1 @@
+alert_id,detected_at,reported_at,alert_type,severity,app_id,src_asn,src_ip_range,count_events,status,analyst_note
