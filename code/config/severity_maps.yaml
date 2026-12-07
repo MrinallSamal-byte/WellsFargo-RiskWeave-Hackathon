@@ -1,0 +1,109 @@
+version: 1
+maps:
+  incident:
+    sev1: 1.0
+    sev-1: 1.0
+    p1: 1.0
+    critical: 1.0
+    sev2: 0.75
+    sev-2: 0.75
+    p2: 0.75
+    high: 0.75
+    sev3: 0.50
+    sev-3: 0.50
+    p3: 0.50
+    medium: 0.50
+    sev4: 0.25
+    sev-4: 0.25
+    p4: 0.25
+    low: 0.25
+  issue:
+    critical: 1.0
+    sev1: 1.0
+    p1: 1.0
+    high: 0.75
+    sev2: 0.75
+    p2: 0.75
+    medium: 0.50
+    moderate: 0.50
+    sev3: 0.50
+    p3: 0.50
+    low: 0.25
+    sev4: 0.25
+    p4: 0.25
+    info: 0.15
+    informational: 0.15
+  defect:
+    p1: 0.90
+    critical: 0.90
+    sev1: 0.90
+    p2: 0.65
+    high: 0.65
+    sev2: 0.65
+    p3: 0.40
+    medium: 0.40
+    sev3: 0.40
+    p4: 0.20
+    low: 0.20
+    trivial: 0.15
+  control_test:
+    ineffective: 0.90
+    failed: 0.90
+    fail: 0.90
+    deficient: 0.90
+    partially effective: 0.60
+    partial: 0.60
+    not tested: 0.30
+    untested: 0.30
+    effective: 0.0
+    passed: 0.0
+    pass: 0.0
+  kri:
+    red: 0.90
+    critical: 0.90
+    amber: 0.50
+    yellow: 0.50
+    orange: 0.65
+    green: 0.10
+    normal: 0.10
+  security_alert:
+    critical: 1.0
+    crit: 1.0
+    sev1: 1.0
+    high: 0.75
+    sev2: 0.75
+    med: 0.45
+    medium: 0.45
+    sev3: 0.45
+    low: 0.20
+    sev4: 0.20
+    info: 0.10
+    informational: 0.10
+  change:
+    high: 0.60
+    critical: 0.75
+    medium: 0.35
+    low: 0.15
+  complaint:
+    fraud_confirmed: 0.75
+    confirmed_fraud: 0.75
+    escalated: 0.60
+    disputed: 0.55
+    unresolved: 0.40
+    open: 0.40
+    pending: 0.35
+    resolved: 0.30
+    no_fault_found: 0.15
+    customer_error: 0.10
+    family_member: 0.15
+    default: 0.35
+  business_event:
+    default: 0.20
+retracted_statuses:
+  - cancelled
+  - false_positive
+  - false positive
+retracted_resolutions:
+  - customer_error
+  - family_member
+  - no_fault_found

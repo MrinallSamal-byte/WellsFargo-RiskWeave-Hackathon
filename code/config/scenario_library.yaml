@@ -1,0 +1,29 @@
+version: 1
+signatures:
+  - name: "Control erosion to fraud loss"
+    sequence:
+      - [CHANGE, DEFECT]
+      - [ANOMALY_EPISODE, CONTROL_TEST]
+      - [SECURITY_ALERT, BURST_EPISODE]
+      - [COMPLAINT, BURST_EPISODE]
+      - [ORE]
+  - name: "Capacity squeeze"
+    sequence:
+      - [CHANGE]
+      - [ANOMALY_EPISODE]
+      - [INCIDENT]
+      - [CONTROL_TEST]
+      - [KRI]
+  - name: "Vendor degradation"
+    sequence:
+      - [KRI]
+      - [INCIDENT]
+      - [BUSINESS_EVENT]
+      - [CONTROL_TEST]
+      - [ISSUE]
+  - name: "Change regression"
+    sequence:
+      - [CHANGE]
+      - [DEFECT]
+      - [INCIDENT]
+      - [KRI]

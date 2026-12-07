@@ -1,0 +1,18 @@
+Account takeover fraud often begins with credential stuffing probes and weakened step-up authentication.
+When device binding or device fingerprint checks evaluate missing attributes as pass, unauthorised transfers bypass velocity rules.
+SMS OTP delivery delays force fallback to email verification, lowering assurance on new device logins.
+Impossible travel and credential stuffing alerts from new autonomous systems indicate coordinated account takeover activity.
+Customers report unrecognised P2P transfers, unexpected password changes, and new device logins without verification prompts.
+Fraud alert triage backlogs delay containment when analysts cannot review high-risk alerts within four hours.
+Connection pool exhaustion causes elevated gateway p95 latency, 504 timeouts, and stuck pending customer payments.
+Autoscaling policies triggered only on CPU fail to detect database connection pool saturation under high concurrency.
+Client retry loops without exponential backoff or jitter amplify timeout cascades across payment services.
+Third-party vendor tokenisation latency and upstream timeouts degrade card authorisation reliability.
+Delayed vendor SLA reports and telemetry monitoring agent outages obscure upstream third-party degradation.
+Defective production releases, configuration changes, and emergency hotfixes can introduce subtle runtime regressions.
+Card-not-present card testing attacks generate repeated low-value authorisation probes blocked by CVV and velocity checks.
+Volumetric bot floods and web scraper bursts are mitigated by edge WAF rate limiting controls.
+Promotional cashback campaigns temporarily increase transaction volumes and rewards-related support inquiries without system faults.
+Ledger reconciliation breaks, duplicate postings, and double-charge complaints signal processing integrity defects.
+Idempotency key regeneration on mobile retries leads to duplicate debits and elevated customer refund counts.
+Daily control testing validates whether preventive and detective safeguards operate effectively over sampled periods.
