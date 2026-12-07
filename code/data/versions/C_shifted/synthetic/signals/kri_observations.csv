@@ -1,0 +1,397 @@
+obs_id,kri_id,period_end,reported_at,value,rag,commentary
+KRI-OBS-00207,KRI-02,2026-09-01T23:59:00Z,2026-09-02T01:59:00Z,18.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00348,KRI-03,2026-09-01T23:59:00Z,2026-09-02T01:59:00Z,190.3,Green,Gateway p95 latency nominal.
+KRI-OBS-00047,KRI-05,2026-09-01T23:59:00Z,2026-09-02T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00016,KRI-06,2026-09-01T23:59:00Z,2026-09-02T01:59:00Z,1.63,Green,Failed login percentage normal.
+KRI-OBS-00390,KRI-02,2026-09-02T23:59:00Z,2026-09-03T01:59:00Z,20.5,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00006,KRI-03,2026-09-02T23:59:00Z,2026-09-03T01:59:00Z,185.9,Green,Gateway p95 latency nominal.
+KRI-OBS-00329,KRI-05,2026-09-02T23:59:00Z,2026-09-03T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00257,KRI-06,2026-09-02T23:59:00Z,2026-09-03T01:59:00Z,0.99,Green,Failed login percentage normal.
+KRI-OBS-00029,KRI-02,2026-09-03T23:59:00Z,2026-09-04T01:59:00Z,18.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00285,KRI-03,2026-09-03T23:59:00Z,2026-09-04T01:59:00Z,202.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00025,KRI-05,2026-09-03T23:59:00Z,2026-09-04T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00287,KRI-06,2026-09-03T23:59:00Z,2026-09-04T01:59:00Z,1.65,Green,Failed login percentage normal.
+KRI-OBS-00026,KRI-02,2026-09-04T23:59:00Z,2026-09-05T01:59:00Z,14.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00291,KRI-03,2026-09-04T23:59:00Z,2026-09-05T01:59:00Z,206.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00101,KRI-05,2026-09-04T23:59:00Z,2026-09-05T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00321,KRI-06,2026-09-04T23:59:00Z,2026-09-05T01:59:00Z,1.29,Green,Failed login percentage normal.
+KRI-OBS-00223,KRI-02,2026-09-05T23:59:00Z,2026-09-06T01:59:00Z,19.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00326,KRI-03,2026-09-05T23:59:00Z,2026-09-06T01:59:00Z,240.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00055,KRI-05,2026-09-05T23:59:00Z,2026-09-06T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00274,KRI-06,2026-09-05T23:59:00Z,2026-09-06T01:59:00Z,1.72,Green,Failed login percentage normal.
+KRI-OBS-00364,KRI-02,2026-09-06T23:59:00Z,2026-09-07T01:59:00Z,27.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00030,KRI-03,2026-09-06T23:59:00Z,2026-09-07T01:59:00Z,217.3,Green,Gateway p95 latency nominal.
+KRI-OBS-00284,KRI-05,2026-09-06T23:59:00Z,2026-09-07T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00166,KRI-06,2026-09-06T23:59:00Z,2026-09-07T01:59:00Z,2.32,Green,Failed login percentage normal.
+KRI-OBS-00036,KRI-01,2026-09-07T23:59:00Z,2026-09-08T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00217,KRI-02,2026-09-07T23:59:00Z,2026-09-08T01:59:00Z,24.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00281,KRI-03,2026-09-07T23:59:00Z,2026-09-08T01:59:00Z,198.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00307,KRI-04,2026-09-07T23:59:00Z,2026-09-08T01:59:00Z,197.9,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00049,KRI-05,2026-09-07T23:59:00Z,2026-09-08T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00150,KRI-06,2026-09-07T23:59:00Z,2026-09-08T01:59:00Z,2.01,Green,Failed login percentage normal.
+KRI-OBS-00267,KRI-07,2026-09-07T23:59:00Z,2026-09-08T01:59:00Z,6.7,Green,Weekly change success rate healthy.
+KRI-OBS-00023,KRI-02,2026-09-08T23:59:00Z,2026-09-09T01:59:00Z,25.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00378,KRI-03,2026-09-08T23:59:00Z,2026-09-09T01:59:00Z,220.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00308,KRI-05,2026-09-08T23:59:00Z,2026-09-09T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00298,KRI-06,2026-09-08T23:59:00Z,2026-09-09T01:59:00Z,1.53,Green,Failed login percentage normal.
+KRI-OBS-00063,KRI-02,2026-09-09T23:59:00Z,2026-09-10T01:59:00Z,20.3,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00183,KRI-03,2026-09-09T23:59:00Z,2026-09-10T01:59:00Z,232.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00162,KRI-05,2026-09-09T23:59:00Z,2026-09-10T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00392,KRI-06,2026-09-09T23:59:00Z,2026-09-10T01:59:00Z,2.03,Green,Failed login percentage normal.
+KRI-OBS-00144,KRI-02,2026-09-10T23:59:00Z,2026-09-11T01:59:00Z,21.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00041,KRI-03,2026-09-10T23:59:00Z,2026-09-11T01:59:00Z,192.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00241,KRI-05,2026-09-10T23:59:00Z,2026-09-11T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00341,KRI-06,2026-09-10T23:59:00Z,2026-09-11T01:59:00Z,1.3,Green,Failed login percentage normal.
+KRI-OBS-00024,KRI-02,2026-09-11T23:59:00Z,2026-09-12T01:59:00Z,21.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00363,KRI-03,2026-09-11T23:59:00Z,2026-09-12T01:59:00Z,216.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00019,KRI-05,2026-09-11T23:59:00Z,2026-09-12T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00165,KRI-06,2026-09-11T23:59:00Z,2026-09-12T01:59:00Z,1.59,Green,Failed login percentage normal.
+KRI-OBS-00248,KRI-02,2026-09-12T23:59:00Z,2026-09-13T01:59:00Z,14.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00105,KRI-03,2026-09-12T23:59:00Z,2026-09-13T01:59:00Z,215.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00286,KRI-05,2026-09-12T23:59:00Z,2026-09-13T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00186,KRI-06,2026-09-12T23:59:00Z,2026-09-13T01:59:00Z,0.98,Green,Failed login percentage normal.
+KRI-OBS-00070,KRI-02,2026-09-13T23:59:00Z,2026-09-14T01:59:00Z,20.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00383,KRI-03,2026-09-13T23:59:00Z,2026-09-14T01:59:00Z,210.7,Green,Gateway p95 latency nominal.
+KRI-OBS-00043,KRI-05,2026-09-13T23:59:00Z,2026-09-14T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00137,KRI-06,2026-09-13T23:59:00Z,2026-09-14T01:59:00Z,1.45,Green,Failed login percentage normal.
+KRI-OBS-00083,KRI-01,2026-09-14T23:59:00Z,2026-09-15T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00118,KRI-02,2026-09-14T23:59:00Z,2026-09-15T01:59:00Z,22.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00290,KRI-03,2026-09-14T23:59:00Z,2026-09-15T01:59:00Z,233.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00141,KRI-04,2026-09-14T23:59:00Z,2026-09-15T01:59:00Z,189.8,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00179,KRI-05,2026-09-14T23:59:00Z,2026-09-15T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00282,KRI-06,2026-09-14T23:59:00Z,2026-09-15T01:59:00Z,1.66,Green,Failed login percentage normal.
+KRI-OBS-00304,KRI-07,2026-09-14T23:59:00Z,2026-09-15T01:59:00Z,5.6,Green,Weekly change success rate healthy.
+KRI-OBS-00095,KRI-02,2026-09-15T23:59:00Z,2026-09-16T01:59:00Z,25.5,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00190,KRI-03,2026-09-15T23:59:00Z,2026-09-16T01:59:00Z,229.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00272,KRI-05,2026-09-15T23:59:00Z,2026-09-16T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00332,KRI-06,2026-09-15T23:59:00Z,2026-09-16T01:59:00Z,1.99,Green,Failed login percentage normal.
+KRI-OBS-00007,KRI-02,2026-09-16T23:59:00Z,2026-09-17T01:59:00Z,27.3,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00301,KRI-03,2026-09-16T23:59:00Z,2026-09-17T01:59:00Z,248.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00380,KRI-05,2026-09-16T23:59:00Z,2026-09-17T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00104,KRI-06,2026-09-16T23:59:00Z,2026-09-17T01:59:00Z,1.0,Green,Failed login percentage normal.
+KRI-OBS-00338,KRI-02,2026-09-17T23:59:00Z,2026-09-18T01:59:00Z,26.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00098,KRI-03,2026-09-17T23:59:00Z,2026-09-18T01:59:00Z,248.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00393,KRI-05,2026-09-17T23:59:00Z,2026-09-18T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00346,KRI-06,2026-09-17T23:59:00Z,2026-09-18T01:59:00Z,1.51,Green,Failed login percentage normal.
+KRI-OBS-00262,KRI-02,2026-09-18T23:59:00Z,2026-09-19T01:59:00Z,20.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00004,KRI-03,2026-09-18T23:59:00Z,2026-09-19T01:59:00Z,205.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00236,KRI-05,2026-09-18T23:59:00Z,2026-09-19T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00097,KRI-06,2026-09-18T23:59:00Z,2026-09-19T01:59:00Z,1.71,Green,Failed login percentage normal.
+KRI-OBS-00080,KRI-02,2026-09-19T23:59:00Z,2026-09-20T01:59:00Z,24.5,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00129,KRI-03,2026-09-19T23:59:00Z,2026-09-20T01:59:00Z,204.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00103,KRI-05,2026-09-19T23:59:00Z,2026-09-20T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00192,KRI-06,2026-09-19T23:59:00Z,2026-09-20T01:59:00Z,2.5,Green,Failed login percentage normal.
+KRI-OBS-00300,KRI-02,2026-09-20T23:59:00Z,2026-09-21T01:59:00Z,17.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00358,KRI-03,2026-09-20T23:59:00Z,2026-09-21T01:59:00Z,225.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00084,KRI-05,2026-09-20T23:59:00Z,2026-09-21T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00067,KRI-06,2026-09-20T23:59:00Z,2026-09-21T01:59:00Z,1.93,Green,Failed login percentage normal.
+KRI-OBS-00216,KRI-01,2026-09-21T23:59:00Z,2026-09-22T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00201,KRI-02,2026-09-21T23:59:00Z,2026-09-22T01:59:00Z,26.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00088,KRI-03,2026-09-21T23:59:00Z,2026-09-22T01:59:00Z,224.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00275,KRI-04,2026-09-21T23:59:00Z,2026-09-22T01:59:00Z,184.4,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00163,KRI-05,2026-09-21T23:59:00Z,2026-09-22T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00239,KRI-06,2026-09-21T23:59:00Z,2026-09-22T01:59:00Z,2.01,Green,Failed login percentage normal.
+KRI-OBS-00032,KRI-07,2026-09-21T23:59:00Z,2026-09-22T01:59:00Z,4.1,Green,Weekly change success rate healthy.
+KRI-OBS-00366,KRI-02,2026-09-22T23:59:00Z,2026-09-23T01:59:00Z,24.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00244,KRI-03,2026-09-22T23:59:00Z,2026-09-23T01:59:00Z,226.3,Green,Gateway p95 latency nominal.
+KRI-OBS-00251,KRI-05,2026-09-22T23:59:00Z,2026-09-23T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00045,KRI-06,2026-09-22T23:59:00Z,2026-09-23T01:59:00Z,1.31,Green,Failed login percentage normal.
+KRI-OBS-00386,KRI-02,2026-09-23T23:59:00Z,2026-09-24T01:59:00Z,22.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00167,KRI-03,2026-09-23T23:59:00Z,2026-09-24T01:59:00Z,207.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00265,KRI-05,2026-09-23T23:59:00Z,2026-09-24T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00197,KRI-06,2026-09-23T23:59:00Z,2026-09-24T01:59:00Z,1.91,Green,Failed login percentage normal.
+KRI-OBS-00010,KRI-02,2026-09-24T23:59:00Z,2026-09-25T01:59:00Z,24.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00382,KRI-03,2026-09-24T23:59:00Z,2026-09-25T01:59:00Z,209.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00253,KRI-05,2026-09-24T23:59:00Z,2026-09-25T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00365,KRI-06,2026-09-24T23:59:00Z,2026-09-25T01:59:00Z,1.6,Green,Failed login percentage normal.
+KRI-OBS-00354,KRI-02,2026-09-25T23:59:00Z,2026-09-26T01:59:00Z,26.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00060,KRI-03,2026-09-25T23:59:00Z,2026-09-26T01:59:00Z,206.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00076,KRI-05,2026-09-25T23:59:00Z,2026-09-26T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00391,KRI-06,2026-09-25T23:59:00Z,2026-09-26T01:59:00Z,1.23,Green,Failed login percentage normal.
+KRI-OBS-00124,KRI-02,2026-09-26T23:59:00Z,2026-09-27T01:59:00Z,21.3,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00215,KRI-03,2026-09-26T23:59:00Z,2026-09-27T01:59:00Z,175.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00323,KRI-05,2026-09-26T23:59:00Z,2026-09-27T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00009,KRI-06,2026-09-26T23:59:00Z,2026-09-27T01:59:00Z,1.5,Green,Failed login percentage normal.
+KRI-OBS-00240,KRI-02,2026-09-27T23:59:00Z,2026-09-28T01:59:00Z,15.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00159,KRI-03,2026-09-27T23:59:00Z,2026-09-28T01:59:00Z,192.3,Green,Gateway p95 latency nominal.
+KRI-OBS-00303,KRI-05,2026-09-27T23:59:00Z,2026-09-28T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00347,KRI-06,2026-09-27T23:59:00Z,2026-09-28T01:59:00Z,1.67,Green,Failed login percentage normal.
+KRI-OBS-00102,KRI-01,2026-09-28T23:59:00Z,2026-09-29T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00086,KRI-02,2026-09-28T23:59:00Z,2026-09-29T01:59:00Z,21.5,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00193,KRI-03,2026-09-28T23:59:00Z,2026-09-29T01:59:00Z,251.4,Green,Gateway p95 latency nominal.
+KRI-OBS-00334,KRI-04,2026-09-28T23:59:00Z,2026-09-29T01:59:00Z,190.7,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00234,KRI-05,2026-09-28T23:59:00Z,2026-09-29T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00109,KRI-06,2026-09-28T23:59:00Z,2026-09-29T01:59:00Z,0.93,Green,Failed login percentage normal.
+KRI-OBS-00213,KRI-07,2026-09-28T23:59:00Z,2026-09-29T01:59:00Z,5.8,Green,Weekly change success rate healthy.
+KRI-OBS-00351,KRI-02,2026-09-29T23:59:00Z,2026-09-30T01:59:00Z,29.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00270,KRI-03,2026-09-29T23:59:00Z,2026-09-30T01:59:00Z,195.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00135,KRI-05,2026-09-29T23:59:00Z,2026-09-30T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00212,KRI-06,2026-09-29T23:59:00Z,2026-09-30T01:59:00Z,1.53,Green,Failed login percentage normal.
+KRI-OBS-00174,KRI-02,2026-09-30T23:59:00Z,2026-10-01T01:59:00Z,16.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00261,KRI-03,2026-09-30T23:59:00Z,2026-10-01T01:59:00Z,209.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00077,KRI-05,2026-09-30T23:59:00Z,2026-10-01T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00125,KRI-06,2026-09-30T23:59:00Z,2026-10-01T01:59:00Z,1.91,Green,Failed login percentage normal.
+KRI-OBS-00373,KRI-02,2026-10-01T23:59:00Z,2026-10-02T01:59:00Z,20.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00276,KRI-03,2026-10-01T23:59:00Z,2026-10-02T01:59:00Z,201.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00108,KRI-05,2026-10-01T23:59:00Z,2026-10-02T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00157,KRI-06,2026-10-01T23:59:00Z,2026-10-02T01:59:00Z,1.77,Green,Failed login percentage normal.
+KRI-OBS-00008,KRI-02,2026-10-02T23:59:00Z,2026-10-03T01:59:00Z,20.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00268,KRI-03,2026-10-02T23:59:00Z,2026-10-03T01:59:00Z,234.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00369,KRI-05,2026-10-02T23:59:00Z,2026-10-03T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00012,KRI-06,2026-10-02T23:59:00Z,2026-10-03T01:59:00Z,1.94,Green,Failed login percentage normal.
+KRI-OBS-00259,KRI-02,2026-10-03T23:59:00Z,2026-10-04T01:59:00Z,18.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00069,KRI-03,2026-10-03T23:59:00Z,2026-10-04T01:59:00Z,225.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00180,KRI-05,2026-10-03T23:59:00Z,2026-10-04T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00022,KRI-06,2026-10-03T23:59:00Z,2026-10-04T01:59:00Z,1.58,Green,Failed login percentage normal.
+KRI-OBS-00092,KRI-02,2026-10-04T23:59:00Z,2026-10-05T01:59:00Z,25.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00040,KRI-03,2026-10-04T23:59:00Z,2026-10-05T01:59:00Z,196.3,Green,Gateway p95 latency nominal.
+KRI-OBS-00221,KRI-05,2026-10-04T23:59:00Z,2026-10-05T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00280,KRI-06,2026-10-04T23:59:00Z,2026-10-05T01:59:00Z,1.75,Green,Failed login percentage normal.
+KRI-OBS-00263,KRI-01,2026-10-05T23:59:00Z,2026-10-06T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00094,KRI-02,2026-10-05T23:59:00Z,2026-10-06T01:59:00Z,23.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00122,KRI-03,2026-10-05T23:59:00Z,2026-10-06T01:59:00Z,248.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00260,KRI-04,2026-10-05T23:59:00Z,2026-10-06T01:59:00Z,340.0,Amber,Tokenisation vendor p95 latency ticked above 300ms amber mark.
+KRI-OBS-00344,KRI-05,2026-10-05T23:59:00Z,2026-10-06T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00001,KRI-06,2026-10-05T23:59:00Z,2026-10-06T01:59:00Z,1.73,Green,Failed login percentage normal.
+KRI-OBS-00199,KRI-07,2026-10-05T23:59:00Z,2026-10-06T01:59:00Z,5.2,Green,Weekly change success rate healthy.
+KRI-OBS-00312,KRI-02,2026-10-06T23:59:00Z,2026-10-07T01:59:00Z,15.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00127,KRI-03,2026-10-06T23:59:00Z,2026-10-07T01:59:00Z,220.4,Green,Gateway p95 latency nominal.
+KRI-OBS-00059,KRI-05,2026-10-06T23:59:00Z,2026-10-07T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00283,KRI-06,2026-10-06T23:59:00Z,2026-10-07T01:59:00Z,1.72,Green,Failed login percentage normal.
+KRI-OBS-00139,KRI-02,2026-10-07T23:59:00Z,2026-10-08T01:59:00Z,25.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00203,KRI-03,2026-10-07T23:59:00Z,2026-10-08T01:59:00Z,198.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00196,KRI-05,2026-10-07T23:59:00Z,2026-10-08T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00319,KRI-06,2026-10-07T23:59:00Z,2026-10-08T01:59:00Z,1.02,Green,Failed login percentage normal.
+KRI-OBS-00051,KRI-02,2026-10-08T23:59:00Z,2026-10-09T01:59:00Z,16.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00246,KRI-03,2026-10-08T23:59:00Z,2026-10-09T01:59:00Z,203.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00113,KRI-05,2026-10-08T23:59:00Z,2026-10-09T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00142,KRI-06,2026-10-08T23:59:00Z,2026-10-09T01:59:00Z,1.37,Green,Failed login percentage normal.
+KRI-OBS-00226,KRI-02,2026-10-09T23:59:00Z,2026-10-10T01:59:00Z,22.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00388,KRI-03,2026-10-09T23:59:00Z,2026-10-10T01:59:00Z,175.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00238,KRI-05,2026-10-09T23:59:00Z,2026-10-10T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00053,KRI-06,2026-10-09T23:59:00Z,2026-10-10T01:59:00Z,1.82,Green,Failed login percentage normal.
+KRI-OBS-00233,KRI-02,2026-10-10T23:59:00Z,2026-10-11T01:59:00Z,23.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00320,KRI-03,2026-10-10T23:59:00Z,2026-10-11T01:59:00Z,228.9,Green,Gateway p95 latency nominal.
+KRI-OBS-00082,KRI-05,2026-10-10T23:59:00Z,2026-10-11T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00056,KRI-06,2026-10-10T23:59:00Z,2026-10-11T01:59:00Z,1.33,Green,Failed login percentage normal.
+KRI-OBS-00151,KRI-02,2026-10-11T23:59:00Z,2026-10-12T01:59:00Z,19.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00371,KRI-03,2026-10-11T23:59:00Z,2026-10-12T01:59:00Z,203.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00355,KRI-05,2026-10-11T23:59:00Z,2026-10-12T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00247,KRI-06,2026-10-11T23:59:00Z,2026-10-12T01:59:00Z,0.97,Green,Failed login percentage normal.
+KRI-OBS-00087,KRI-01,2026-10-12T23:59:00Z,2026-10-13T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00126,KRI-02,2026-10-12T23:59:00Z,2026-10-13T01:59:00Z,21.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00375,KRI-03,2026-10-12T23:59:00Z,2026-10-13T01:59:00Z,235.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00115,KRI-04,2026-10-12T23:59:00Z,2026-10-13T01:59:00Z,290.0,Green,"Vendor latency reported at 290ms, marginally below amber."
+KRI-OBS-00367,KRI-05,2026-10-12T23:59:00Z,2026-10-13T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00161,KRI-06,2026-10-12T23:59:00Z,2026-10-13T01:59:00Z,1.65,Green,Failed login percentage normal.
+KRI-OBS-00034,KRI-07,2026-10-12T23:59:00Z,2026-10-13T01:59:00Z,5.2,Green,Weekly change success rate healthy.
+KRI-OBS-00120,KRI-02,2026-10-13T23:59:00Z,2026-10-14T01:59:00Z,21.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00064,KRI-03,2026-10-13T23:59:00Z,2026-10-14T01:59:00Z,183.3,Green,Gateway p95 latency nominal.
+KRI-OBS-00317,KRI-05,2026-10-13T23:59:00Z,2026-10-14T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00292,KRI-06,2026-10-13T23:59:00Z,2026-10-14T01:59:00Z,0.98,Green,Failed login percentage normal.
+KRI-OBS-00052,KRI-02,2026-10-14T23:59:00Z,2026-10-15T01:59:00Z,24.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00173,KRI-03,2026-10-14T23:59:00Z,2026-10-15T01:59:00Z,216.4,Green,Gateway p95 latency nominal.
+KRI-OBS-00200,KRI-05,2026-10-14T23:59:00Z,2026-10-15T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00062,KRI-06,2026-10-14T23:59:00Z,2026-10-15T01:59:00Z,1.8,Green,Failed login percentage normal.
+KRI-OBS-00224,KRI-02,2026-10-15T23:59:00Z,2026-10-16T01:59:00Z,28.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00357,KRI-03,2026-10-15T23:59:00Z,2026-10-16T01:59:00Z,174.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00156,KRI-05,2026-10-15T23:59:00Z,2026-10-16T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00158,KRI-06,2026-10-15T23:59:00Z,2026-10-16T01:59:00Z,1.93,Green,Failed login percentage normal.
+KRI-OBS-00293,KRI-02,2026-10-16T23:59:00Z,2026-10-17T01:59:00Z,30.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00229,KRI-03,2026-10-16T23:59:00Z,2026-10-17T01:59:00Z,173.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00042,KRI-05,2026-10-16T23:59:00Z,2026-10-17T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00085,KRI-06,2026-10-16T23:59:00Z,2026-10-17T01:59:00Z,2.12,Green,Failed login percentage normal.
+KRI-OBS-00131,KRI-02,2026-10-17T23:59:00Z,2026-10-18T01:59:00Z,20.2,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00169,KRI-03,2026-10-17T23:59:00Z,2026-10-18T01:59:00Z,185.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00339,KRI-05,2026-10-17T23:59:00Z,2026-10-18T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00342,KRI-06,2026-10-17T23:59:00Z,2026-10-18T01:59:00Z,0.97,Green,Failed login percentage normal.
+KRI-OBS-00350,KRI-02,2026-10-18T23:59:00Z,2026-10-19T01:59:00Z,41.0,Green,Alert queue elevated during festive promo but still within SLA.
+KRI-OBS-00209,KRI-03,2026-10-18T23:59:00Z,2026-10-19T01:59:00Z,195.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00389,KRI-05,2026-10-18T23:59:00Z,2026-10-19T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00343,KRI-06,2026-10-18T23:59:00Z,2026-10-19T01:59:00Z,1.81,Green,Failed login percentage normal.
+KRI-OBS-00168,KRI-01,2026-10-19T23:59:00Z,2026-10-20T01:59:00Z,1,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00033,KRI-02,2026-10-19T23:59:00Z,2026-10-20T01:59:00Z,23.2,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00311,KRI-03,2026-10-19T23:59:00Z,2026-10-20T01:59:00Z,211.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00362,KRI-04,2026-10-19T23:59:00Z,2026-10-20T01:59:00Z,360.0,Amber,Tokenisation vendor p95 latency back to 360ms Amber.
+KRI-OBS-00309,KRI-05,2026-10-19T23:59:00Z,2026-10-20T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00356,KRI-06,2026-10-19T23:59:00Z,2026-10-20T01:59:00Z,1.3,Green,Failed login percentage normal.
+KRI-OBS-00005,KRI-07,2026-10-19T23:59:00Z,2026-10-20T01:59:00Z,6.3,Green,Weekly change success rate healthy.
+KRI-OBS-00336,KRI-02,2026-10-20T23:59:00Z,2026-10-21T01:59:00Z,18.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00133,KRI-03,2026-10-20T23:59:00Z,2026-10-21T01:59:00Z,215.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00178,KRI-05,2026-10-20T23:59:00Z,2026-10-21T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00376,KRI-06,2026-10-20T23:59:00Z,2026-10-21T01:59:00Z,1.87,Green,Failed login percentage normal.
+KRI-OBS-00079,KRI-02,2026-10-21T23:59:00Z,2026-10-22T01:59:00Z,17.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00145,KRI-03,2026-10-21T23:59:00Z,2026-10-22T01:59:00Z,200.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00352,KRI-05,2026-10-21T23:59:00Z,2026-10-22T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00254,KRI-06,2026-10-21T23:59:00Z,2026-10-22T01:59:00Z,1.96,Green,Failed login percentage normal.
+KRI-OBS-00294,KRI-02,2026-10-22T23:59:00Z,2026-10-23T01:59:00Z,29.2,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00021,KRI-03,2026-10-22T23:59:00Z,2026-10-23T01:59:00Z,201.7,Green,Gateway p95 latency nominal.
+KRI-OBS-00396,KRI-05,2026-10-22T23:59:00Z,2026-10-23T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00171,KRI-06,2026-10-22T23:59:00Z,2026-10-23T01:59:00Z,2.09,Green,Failed login percentage normal.
+KRI-OBS-00176,KRI-02,2026-10-23T23:59:00Z,2026-10-24T01:59:00Z,21.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00322,KRI-03,2026-10-23T23:59:00Z,2026-10-24T01:59:00Z,239.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00384,KRI-05,2026-10-23T23:59:00Z,2026-10-24T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00181,KRI-06,2026-10-23T23:59:00Z,2026-10-24T01:59:00Z,1.64,Green,Failed login percentage normal.
+KRI-OBS-00360,KRI-02,2026-10-24T23:59:00Z,2026-10-25T01:59:00Z,22.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00273,KRI-03,2026-10-24T23:59:00Z,2026-10-25T01:59:00Z,217.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00121,KRI-05,2026-10-24T23:59:00Z,2026-10-25T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00147,KRI-06,2026-10-24T23:59:00Z,2026-10-25T01:59:00Z,1.68,Green,Failed login percentage normal.
+KRI-OBS-00013,KRI-02,2026-10-25T23:59:00Z,2026-10-26T01:59:00Z,16.2,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00385,KRI-03,2026-10-25T23:59:00Z,2026-10-26T01:59:00Z,211.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00256,KRI-05,2026-10-25T23:59:00Z,2026-10-26T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00090,KRI-06,2026-10-25T23:59:00Z,2026-10-26T01:59:00Z,1.61,Green,Failed login percentage normal.
+KRI-OBS-00153,KRI-01,2026-10-26T23:59:00Z,2026-10-27T01:59:00Z,1,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00017,KRI-02,2026-10-26T23:59:00Z,2026-10-27T01:59:00Z,22.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00066,KRI-03,2026-10-26T23:59:00Z,2026-10-27T01:59:00Z,228.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00327,KRI-04,2026-10-26T23:59:00Z,2026-10-27T01:59:00Z,181.8,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00134,KRI-05,2026-10-26T23:59:00Z,2026-10-27T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00202,KRI-06,2026-10-26T23:59:00Z,2026-10-27T01:59:00Z,1.41,Green,Failed login percentage normal.
+KRI-OBS-00138,KRI-07,2026-10-26T23:59:00Z,2026-10-27T01:59:00Z,7.9,Green,Weekly change success rate healthy.
+KRI-OBS-00050,KRI-02,2026-10-27T23:59:00Z,2026-10-28T01:59:00Z,29.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00185,KRI-03,2026-10-27T23:59:00Z,2026-10-28T01:59:00Z,200.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00315,KRI-05,2026-10-27T23:59:00Z,2026-10-28T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00123,KRI-06,2026-10-27T23:59:00Z,2026-10-28T01:59:00Z,1.44,Green,Failed login percentage normal.
+KRI-OBS-00306,KRI-02,2026-10-28T23:59:00Z,2026-10-29T01:59:00Z,19.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00184,KRI-03,2026-10-28T23:59:00Z,2026-10-29T01:59:00Z,228.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00381,KRI-05,2026-10-28T23:59:00Z,2026-10-29T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00194,KRI-06,2026-10-28T23:59:00Z,2026-10-29T01:59:00Z,1.15,Green,Failed login percentage normal.
+KRI-OBS-00325,KRI-02,2026-10-29T23:59:00Z,2026-10-30T01:59:00Z,22.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00091,KRI-03,2026-10-29T23:59:00Z,2026-10-30T01:59:00Z,249.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00002,KRI-05,2026-10-29T23:59:00Z,2026-10-30T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00187,KRI-06,2026-10-29T23:59:00Z,2026-10-30T01:59:00Z,1.78,Green,Failed login percentage normal.
+KRI-OBS-00096,KRI-02,2026-10-30T23:59:00Z,2026-10-31T01:59:00Z,30.0,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00048,KRI-03,2026-10-30T23:59:00Z,2026-10-31T01:59:00Z,218.2,Green,Gateway p95 latency nominal.
+KRI-OBS-00271,KRI-05,2026-10-30T23:59:00Z,2026-10-31T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00058,KRI-06,2026-10-30T23:59:00Z,2026-10-31T01:59:00Z,1.54,Green,Failed login percentage normal.
+KRI-OBS-00028,KRI-02,2026-10-31T23:59:00Z,2026-11-01T01:59:00Z,23.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00210,KRI-03,2026-10-31T23:59:00Z,2026-11-01T01:59:00Z,208.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00078,KRI-05,2026-10-31T23:59:00Z,2026-11-01T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00140,KRI-06,2026-10-31T23:59:00Z,2026-11-01T01:59:00Z,1.44,Green,Failed login percentage normal.
+KRI-OBS-00353,KRI-02,2026-11-01T23:59:00Z,2026-11-02T01:59:00Z,17.2,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00345,KRI-03,2026-11-01T23:59:00Z,2026-11-02T01:59:00Z,207.4,Green,Gateway p95 latency nominal.
+KRI-OBS-00074,KRI-05,2026-11-01T23:59:00Z,2026-11-02T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00297,KRI-06,2026-11-01T23:59:00Z,2026-11-02T01:59:00Z,1.56,Green,Failed login percentage normal.
+KRI-OBS-00318,KRI-01,2026-11-02T23:59:00Z,2026-11-03T01:59:00Z,5,Amber,Confirmed ATO count rose to 5 this week across mobile P2P.
+KRI-OBS-00073,KRI-02,2026-11-02T23:59:00Z,2026-11-03T01:59:00Z,17.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00204,KRI-03,2026-11-02T23:59:00Z,2026-11-03T01:59:00Z,214.3,Green,Gateway p95 latency nominal.
+KRI-OBS-00295,KRI-04,2026-11-02T23:59:00Z,2026-11-03T01:59:00Z,198.4,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00242,KRI-05,2026-11-02T23:59:00Z,2026-11-03T01:59:00Z,3,Green,Ledger reconciliation breaks ticked up slightly to 3.
+KRI-OBS-00148,KRI-06,2026-11-02T23:59:00Z,2026-11-03T01:59:00Z,4.8,Amber,Failed login rate exceeded 4% amber threshold on APP-IAM.
+KRI-OBS-00316,KRI-07,2026-11-02T23:59:00Z,2026-11-03T01:59:00Z,7.1,Green,Weekly change success rate healthy.
+KRI-OBS-00374,KRI-02,2026-11-03T23:59:00Z,2026-11-04T01:59:00Z,26.3,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00269,KRI-03,2026-11-03T23:59:00Z,2026-11-04T01:59:00Z,209.7,Green,Gateway p95 latency nominal.
+KRI-OBS-00111,KRI-05,2026-11-03T23:59:00Z,2026-11-04T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00394,KRI-06,2026-11-03T23:59:00Z,2026-11-04T01:59:00Z,1.74,Green,Failed login percentage normal.
+KRI-OBS-00075,KRI-02,2026-11-04T23:59:00Z,2026-11-05T01:59:00Z,64.0,Amber,Fraud alert triage backlog exceeded 4h SLA.
+KRI-OBS-00296,KRI-03,2026-11-04T23:59:00Z,2026-11-05T01:59:00Z,199.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00020,KRI-05,2026-11-04T23:59:00Z,2026-11-05T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00328,KRI-06,2026-11-04T23:59:00Z,2026-11-05T01:59:00Z,1.84,Green,Failed login percentage normal.
+KRI-OBS-00228,KRI-02,2026-11-05T23:59:00Z,2026-11-06T01:59:00Z,88.0,Amber,Fraud alert triage queue continues growing.
+KRI-OBS-00015,KRI-03,2026-11-05T23:59:00Z,2026-11-06T01:59:00Z,227.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00152,KRI-05,2026-11-05T23:59:00Z,2026-11-06T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00252,KRI-06,2026-11-05T23:59:00Z,2026-11-06T01:59:00Z,1.0,Green,Failed login percentage normal.
+KRI-OBS-00099,KRI-02,2026-11-06T23:59:00Z,2026-11-07T01:59:00Z,18.4,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00072,KRI-03,2026-11-06T23:59:00Z,2026-11-07T01:59:00Z,216.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00395,KRI-05,2026-11-06T23:59:00Z,2026-11-07T01:59:00Z,7,Amber,Ledger reconciliation breaks rose to 7 (Amber) due to duplicate postings.
+KRI-OBS-00038,KRI-06,2026-11-06T23:59:00Z,2026-11-07T01:59:00Z,1.59,Green,Failed login percentage normal.
+KRI-OBS-00218,KRI-02,2026-11-07T23:59:00Z,2026-11-08T01:59:00Z,21.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00208,KRI-03,2026-11-07T23:59:00Z,2026-11-08T01:59:00Z,249.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00189,KRI-05,2026-11-07T23:59:00Z,2026-11-08T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00299,KRI-06,2026-11-07T23:59:00Z,2026-11-08T01:59:00Z,1.51,Green,Failed login percentage normal.
+KRI-OBS-00130,KRI-02,2026-11-08T23:59:00Z,2026-11-09T01:59:00Z,22.5,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00046,KRI-03,2026-11-08T23:59:00Z,2026-11-09T01:59:00Z,243.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00250,KRI-05,2026-11-08T23:59:00Z,2026-11-09T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00255,KRI-06,2026-11-08T23:59:00Z,2026-11-09T01:59:00Z,1.84,Green,Failed login percentage normal.
+KRI-OBS-00175,KRI-01,2026-11-09T23:59:00Z,2026-11-10T01:59:00Z,31,Red,Weekly confirmed ATO jumped to 31 (Red).
+KRI-OBS-00037,KRI-02,2026-11-09T23:59:00Z,2026-11-10T01:59:00Z,21.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00057,KRI-03,2026-11-09T23:59:00Z,2026-11-10T01:59:00Z,205.9,Green,Gateway p95 latency nominal.
+KRI-OBS-00324,KRI-04,2026-11-09T23:59:00Z,2026-11-10T01:59:00Z,201.5,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00177,KRI-05,2026-11-09T23:59:00Z,2026-11-10T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00065,KRI-06,2026-11-09T23:59:00Z,2026-11-10T01:59:00Z,1.4,Green,Failed login percentage normal.
+KRI-OBS-00027,KRI-07,2026-11-09T23:59:00Z,2026-11-10T01:59:00Z,3.4,Green,Weekly change success rate healthy.
+KRI-OBS-00031,KRI-02,2026-11-10T23:59:00Z,2026-11-11T01:59:00Z,20.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00372,KRI-03,2026-11-10T23:59:00Z,2026-11-11T01:59:00Z,212.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00361,KRI-05,2026-11-10T23:59:00Z,2026-11-11T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00003,KRI-06,2026-11-10T23:59:00Z,2026-11-11T01:59:00Z,1.26,Green,Failed login percentage normal.
+KRI-OBS-00136,KRI-02,2026-11-11T23:59:00Z,2026-11-12T01:59:00Z,17.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00106,KRI-03,2026-11-11T23:59:00Z,2026-11-12T01:59:00Z,860.0,Amber,Gateway p95 latency elevated due to connection pool saturation.
+KRI-OBS-00205,KRI-05,2026-11-11T23:59:00Z,2026-11-12T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00100,KRI-06,2026-11-11T23:59:00Z,2026-11-12T01:59:00Z,1.39,Green,Failed login percentage normal.
+KRI-OBS-00188,KRI-02,2026-11-12T23:59:00Z,2026-11-13T01:59:00Z,19.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00054,KRI-03,2026-11-12T23:59:00Z,2026-11-13T01:59:00Z,940.0,Amber,Gateway p95 latency elevated due to connection pool saturation.
+KRI-OBS-00172,KRI-05,2026-11-12T23:59:00Z,2026-11-13T01:59:00Z,15,Amber,Ledger reconciliation breaks climbed to 15 from repeated double postings.
+KRI-OBS-00110,KRI-06,2026-11-12T23:59:00Z,2026-11-13T01:59:00Z,1.73,Green,Failed login percentage normal.
+KRI-OBS-00071,KRI-02,2026-11-13T23:59:00Z,2026-11-14T01:59:00Z,22.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00011,KRI-03,2026-11-13T23:59:00Z,2026-11-14T01:59:00Z,1080.0,Amber,Gateway p95 latency elevated due to connection pool saturation.
+KRI-OBS-00155,KRI-05,2026-11-13T23:59:00Z,2026-11-14T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00068,KRI-06,2026-11-13T23:59:00Z,2026-11-14T01:59:00Z,1.76,Green,Failed login percentage normal.
+KRI-OBS-00387,KRI-02,2026-11-14T23:59:00Z,2026-11-15T01:59:00Z,20.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00243,KRI-03,2026-11-14T23:59:00Z,2026-11-15T01:59:00Z,1240.0,Amber,Gateway p95 latency elevated due to connection pool saturation.
+KRI-OBS-00379,KRI-05,2026-11-14T23:59:00Z,2026-11-15T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00117,KRI-06,2026-11-14T23:59:00Z,2026-11-15T01:59:00Z,1.38,Green,Failed login percentage normal.
+KRI-OBS-00112,KRI-02,2026-11-15T23:59:00Z,2026-11-16T01:59:00Z,22.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00170,KRI-03,2026-11-15T23:59:00Z,2026-11-16T01:59:00Z,1850.0,Red,Gateway p95 latency elevated due to connection pool saturation.
+KRI-OBS-00182,KRI-05,2026-11-15T23:59:00Z,2026-11-16T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00232,KRI-06,2026-11-15T23:59:00Z,2026-11-16T01:59:00Z,1.24,Green,Failed login percentage normal.
+KRI-OBS-00164,KRI-01,2026-11-16T23:59:00Z,2026-11-17T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00211,KRI-02,2026-11-16T23:59:00Z,2026-11-17T01:59:00Z,20.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00237,KRI-03,2026-11-16T23:59:00Z,2026-11-17T01:59:00Z,214.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00340,KRI-04,2026-11-16T23:59:00Z,2026-11-17T01:59:00Z,201.9,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00225,KRI-05,2026-11-16T23:59:00Z,2026-11-17T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00333,KRI-06,2026-11-16T23:59:00Z,2026-11-17T01:59:00Z,1.92,Green,Failed login percentage normal.
+KRI-OBS-00330,KRI-07,2026-11-16T23:59:00Z,2026-11-17T01:59:00Z,4.7,Green,Weekly change success rate healthy.
+KRI-OBS-00119,KRI-02,2026-11-17T23:59:00Z,2026-11-18T01:59:00Z,24.5,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00214,KRI-03,2026-11-17T23:59:00Z,2026-11-18T01:59:00Z,235.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00249,KRI-05,2026-11-17T23:59:00Z,2026-11-18T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00314,KRI-06,2026-11-17T23:59:00Z,2026-11-18T01:59:00Z,1.81,Green,Failed login percentage normal.
+KRI-OBS-00235,KRI-02,2026-11-18T23:59:00Z,2026-11-19T01:59:00Z,16.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00227,KRI-03,2026-11-18T23:59:00Z,2026-11-19T01:59:00Z,189.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00219,KRI-05,2026-11-18T23:59:00Z,2026-11-19T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00370,KRI-06,2026-11-18T23:59:00Z,2026-11-19T01:59:00Z,1.99,Green,Failed login percentage normal.
+KRI-OBS-00368,KRI-02,2026-11-19T23:59:00Z,2026-11-20T01:59:00Z,27.1,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00160,KRI-03,2026-11-19T23:59:00Z,2026-11-20T01:59:00Z,232.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00039,KRI-05,2026-11-19T23:59:00Z,2026-11-20T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00313,KRI-06,2026-11-19T23:59:00Z,2026-11-20T01:59:00Z,1.58,Green,Failed login percentage normal.
+KRI-OBS-00220,KRI-02,2026-11-20T23:59:00Z,2026-11-21T01:59:00Z,16.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00245,KRI-03,2026-11-20T23:59:00Z,2026-11-21T01:59:00Z,170.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00143,KRI-05,2026-11-20T23:59:00Z,2026-11-21T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00191,KRI-06,2026-11-20T23:59:00Z,2026-11-21T01:59:00Z,1.23,Green,Failed login percentage normal.
+KRI-OBS-00279,KRI-02,2026-11-21T23:59:00Z,2026-11-22T01:59:00Z,23.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00302,KRI-03,2026-11-21T23:59:00Z,2026-11-22T01:59:00Z,174.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00146,KRI-05,2026-11-21T23:59:00Z,2026-11-22T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00231,KRI-06,2026-11-21T23:59:00Z,2026-11-22T01:59:00Z,1.26,Green,Failed login percentage normal.
+KRI-OBS-00337,KRI-02,2026-11-22T23:59:00Z,2026-11-23T01:59:00Z,25.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00288,KRI-03,2026-11-22T23:59:00Z,2026-11-23T01:59:00Z,236.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00258,KRI-05,2026-11-22T23:59:00Z,2026-11-23T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00035,KRI-06,2026-11-22T23:59:00Z,2026-11-23T01:59:00Z,1.86,Green,Failed login percentage normal.
+KRI-OBS-00289,KRI-01,2026-11-23T23:59:00Z,2026-11-24T01:59:00Z,2,Green,Confirmed ATO weekly count within appetite.
+KRI-OBS-00305,KRI-02,2026-11-23T23:59:00Z,2026-11-24T01:59:00Z,21.9,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00264,KRI-03,2026-11-23T23:59:00Z,2026-11-24T01:59:00Z,216.1,Green,Gateway p95 latency nominal.
+KRI-OBS-00093,KRI-04,2026-11-23T23:59:00Z,2026-11-24T01:59:00Z,195.4,Green,Tokenisation vendor latency healthy.
+KRI-OBS-00359,KRI-05,2026-11-23T23:59:00Z,2026-11-24T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00277,KRI-06,2026-11-23T23:59:00Z,2026-11-24T01:59:00Z,1.12,Green,Failed login percentage normal.
+KRI-OBS-00349,KRI-07,2026-11-23T23:59:00Z,2026-11-24T01:59:00Z,6.9,Green,Weekly change success rate healthy.
+KRI-OBS-00310,KRI-02,2026-11-24T23:59:00Z,2026-11-25T01:59:00Z,21.3,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00377,KRI-03,2026-11-24T23:59:00Z,2026-11-25T01:59:00Z,231.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00331,KRI-05,2026-11-24T23:59:00Z,2026-11-25T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00222,KRI-06,2026-11-24T23:59:00Z,2026-11-25T01:59:00Z,1.63,Green,Failed login percentage normal.
+KRI-OBS-00014,KRI-02,2026-11-25T23:59:00Z,2026-11-26T01:59:00Z,32.6,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00195,KRI-03,2026-11-25T23:59:00Z,2026-11-26T01:59:00Z,230.5,Green,Gateway p95 latency nominal.
+KRI-OBS-00044,KRI-05,2026-11-25T23:59:00Z,2026-11-26T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00061,KRI-06,2026-11-25T23:59:00Z,2026-11-26T01:59:00Z,1.86,Green,Failed login percentage normal.
+KRI-OBS-00128,KRI-02,2026-11-26T23:59:00Z,2026-11-27T01:59:00Z,18.7,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00206,KRI-03,2026-11-26T23:59:00Z,2026-11-27T01:59:00Z,193.0,Green,Gateway p95 latency nominal.
+KRI-OBS-00107,KRI-05,2026-11-26T23:59:00Z,2026-11-27T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00278,KRI-06,2026-11-26T23:59:00Z,2026-11-27T01:59:00Z,1.33,Green,Failed login percentage normal.
+KRI-OBS-00154,KRI-02,2026-11-27T23:59:00Z,2026-11-28T01:59:00Z,26.3,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00018,KRI-03,2026-11-27T23:59:00Z,2026-11-28T01:59:00Z,178.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00132,KRI-05,2026-11-27T23:59:00Z,2026-11-28T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00230,KRI-06,2026-11-27T23:59:00Z,2026-11-28T01:59:00Z,1.55,Green,Failed login percentage normal.
+KRI-OBS-00266,KRI-02,2026-11-28T23:59:00Z,2026-11-29T01:59:00Z,13.8,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00116,KRI-03,2026-11-28T23:59:00Z,2026-11-29T01:59:00Z,255.8,Green,Gateway p95 latency nominal.
+KRI-OBS-00149,KRI-05,2026-11-28T23:59:00Z,2026-11-29T01:59:00Z,0,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00114,KRI-06,2026-11-28T23:59:00Z,2026-11-29T01:59:00Z,1.31,Green,Failed login percentage normal.
+KRI-OBS-00081,KRI-02,2026-11-29T23:59:00Z,2026-11-30T01:59:00Z,14.5,Green,Fraud triage queue within 4h SLA.
+KRI-OBS-00335,KRI-03,2026-11-29T23:59:00Z,2026-11-30T01:59:00Z,224.6,Green,Gateway p95 latency nominal.
+KRI-OBS-00089,KRI-05,2026-11-29T23:59:00Z,2026-11-30T01:59:00Z,1,Green,Daily ledger reconciliation balanced.
+KRI-OBS-00198,KRI-06,2026-11-29T23:59:00Z,2026-11-30T01:59:00Z,1.5,Green,Failed login percentage normal.
