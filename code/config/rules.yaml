@@ -1,0 +1,197 @@
+version: 1
+tick:
+  step: P1D
+windows:
+  lookback_days: 21
+  recent_days: 7
+  prior_days: 14
+  persistence_days: 14
+  baseline_days: 14
+links:
+  min_edge_confidence: 0.15
+  min_support_link: 0.30
+  semantic_floor: 0.18
+  semantic_span: 0.32
+  semantic_scale: 0.85
+  related_min_conf: 0.35
+  related_window_days: 14
+  precedes_window_days: 7
+  precedes_decay_days: 3.0
+  introduced_by_hours: 72
+  introduced_by_decay_hours: 48.0
+  hop_decay: 0.75
+  max_hops: 4
+  depends_on_factor: 0.80
+  word_weight: 0.60
+  char_weight: 0.40
+weights:
+  bias: -4.3
+  acc: 2.8
+  div: 1.2
+  indep: 0.4
+  pers: 0.9
+  trend: 1.6
+  ctrl: 1.1
+  spread: 0.4
+  impact: 1.4
+  counter: 2.0
+k_acc: 2.0
+counter_k: 1.5
+half_life_days:
+  default: 7.0
+  ORE: 14.0
+  CONTROL_TEST: 21.0
+source_reliability:
+  ORE: 0.95
+  CONTROL_TEST: 0.90
+  INCIDENT: 0.90
+  KRI: 0.85
+  ISSUE: 0.85
+  DEFECT: 0.70
+  ANOMALY_EPISODE: 0.75
+  BURST_EPISODE: 0.70
+  SECURITY_ALERT: 0.60
+  COMPLAINT: 0.55
+  CHANGE: 0.40
+  BUSINESS_EVENT: 0.30
+thresholds:
+  emerge: 0.74
+  watch: 0.30
+  investigate_mid: 0.50
+  downgrade: 0.50
+  downgrade_ticks: 3
+  close_days: 7
+  watch_expire_days: 5
+  rerais_delta: 0.15
+  rerais_min_new: 2
+  min_watch_items: 2
+  related_fm_min_share: 0.40
+  related_fm_min_p: 0.30
+  scope_merge_jaccard: 0.50
+  scope_evolve_jaccard: 0.30
+gates:
+  min_items: 3
+  min_types_emerging: 3
+  min_types_investigate: 2
+  min_span_days: 3
+  max_single_share: 0.60
+  max_counter: 0.60
+temporal:
+  min_points_hourly: 48
+  min_days: 7
+  cusum_k: 0.5
+  cusum_h: 4.0
+  z_point: 2.0
+  z_spike: 6.0
+  ewma_lambda: 0.3
+  ewma_l: 3.0
+  episode_window_days: 5
+  episode_min_points: 3
+  episode_close_normal_days: 2
+  episode_reopen_days: 5
+  burst_p: 0.01
+  burst_min: 3
+  burst_floor_rate: 0.5
+  rr_p: 0.10
+  rr_min_recent: 3
+  mk_p: 0.20
+  mk_min_points: 4
+  gap_min_missing_hourly: 3
+  lead_lag_min_overlap: 10
+  lead_lag_max_lag: 5
+  lead_lag_min_corr: 0.60
+explained_by:
+  weight_factor: 0.20
+  magnitude_band: [0.5, 1.6]
+  confirm_return_hours: 48
+  semantic_min_sim: 0.25
+  base_conf: 0.80
+  confirmed_conf: 0.95
+novel:
+  residual_max_link: 0.40
+  lookback_days: 14
+  min_item_weight: 0.10
+  affinity_max_days: 5
+  affinity_min_weight: 0.30
+  min_size: 4
+  min_types: 3
+  min_span_days: 3
+  min_mass: 1.2
+  bias: -3.5
+  show_threshold: 0.60
+  louvain_seed: 42
+  louvain_resolution: 1.0
+  stable_ticks: 3
+  community_jaccard: 0.40
+prior_base_rates:
+  default: 0.05
+sla:
+  EMERGING:
+    ack_days: 1
+    investigate_days: 2
+    disposition_days: 7
+  NEEDS_INVESTIGATION:
+    ack_days: 2
+    request_info_days: 5
+  NOVEL_CANDIDATE:
+    ack_days: 3
+forecast:
+  k: 7
+  min_snapshots: 4
+  alpha: 0.80
+  max_days: 14
+# Advisory risk score and forecast (ADR-008). Never used by detection, gates or states.
+outlook:
+  horizon_days: 7
+  damping: 0.8
+  stale_after_days: 2
+  min_sigma: 0.25
+  impact_weights:
+    observed: 0.35
+    severity: 0.35
+    processes: 0.30
+  process_cap: 4
+  control_credit: 0.4
+  unknown_control_weakness: 0.5
+  rating:
+    critical: 60
+    high: 40
+    medium: 20
+impact:
+  depth: 4
+  criticality_weights:
+    "1": 1.0
+    "2": 0.7
+    "3": 0.4
+    "4": 0.2
+control_advisor:
+  overdue_factor: 2.0
+  mismatch_ratio: 2.0
+data_health:
+  silence_factor: 3.0
+  volume_z: 3.0
+notify:
+  dedupe_hours: 24
+  retries: 3
+suppression:
+  max_days_without_approval: 7
+  breakthrough_p: 0.85
+features:
+  risk_outlook: true
+  rw_01: true
+  rw_02: true
+  rw_03: true
+  rw_04: true
+  rw_05: true
+  rw_06: false
+  rw_07: false
+  rw_08: false
+  rw_09: false
+  rw_10: false
+  rw_11: false
+  rw_12: false
+  rw_13: false
+  rw_14: false
+  rw_15: false
+  rw_16: false
+  rw_17: false
