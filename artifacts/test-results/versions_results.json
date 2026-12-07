@@ -1,0 +1,626 @@
+[
+  {
+    "key": "A_main",
+    "title": "A. main",
+    "purpose": "Primary scenario; the only version used for building and tuning.",
+    "seed": 42,
+    "offsets": {
+      "SCN-1": 14,
+      "SCN-4": 7
+    },
+    "scenarios": null,
+    "drop": null,
+    "noise_scale": 1.0,
+    "risk_present": true,
+    "days": 90,
+    "rows_total": 113904,
+    "rows": {
+      "signals/business_events": 2,
+      "signals/change_events": 139,
+      "signals/control_tests": 14,
+      "signals/customer_complaints": 1579,
+      "signals/defects": 107,
+      "signals/incidents": 46,
+      "signals/issues": 17,
+      "signals/kri_observations": 396,
+      "signals/operational_risk_events": 11,
+      "signals/security_alerts": 1263,
+      "signals/telemetry_hourly": 110160,
+      "reference/app_dependencies": 17,
+      "reference/app_process_map": 16,
+      "reference/applications": 11,
+      "reference/control_mappings": 31,
+      "reference/controls": 9,
+      "reference/failure_modes": 6,
+      "reference/kri_definitions": 7,
+      "reference/metric_definitions": 51,
+      "reference/org_units": 7,
+      "reference/processes": 6,
+      "reference/risk_themes": 5,
+      "reference/vendors": 4
+    },
+    "path": "code/data/synthetic",
+    "evaluation": {
+      "metrics": {
+        "scenarios_total": 5,
+        "scenarios_passed": 5,
+        "detection_rate": 1.0,
+        "false_alerts": 0,
+        "mean_lead_time_days": 5.5,
+        "emerging_insights_total": 0,
+        "audit_valid": true,
+        "novel_patterns_raised": 3,
+        "novel_patterns_off_story": 2
+      },
+      "audit_valid": true,
+      "replay_seconds": 44.9,
+      "scenarios": [
+        {
+          "scenario": "SCN-1",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-ATO:EMERGING",
+          "verdict": "HIT",
+          "detected_on": "2026-10-18",
+          "window": [
+            "2026-10-17",
+            "2026-10-23"
+          ],
+          "timing_error_days": 0,
+          "lead_days": 7.0,
+          "final_state": "RESOLVING"
+        },
+        {
+          "scenario": "SCN-2",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-CAP:EMERGING",
+          "verdict": "HIT",
+          "detected_on": "2026-10-28",
+          "window": [
+            "2026-10-28",
+            "2026-10-31"
+          ],
+          "timing_error_days": 0,
+          "lead_days": 4.0,
+          "final_state": "RESOLVING"
+        },
+        {
+          "scenario": "SCN-3",
+          "type": "NO_EMERGENCE",
+          "expected": "NO_ALERT",
+          "verdict": "CORRECT_NO_ALERT",
+          "detected_on": null,
+          "window": [
+            "2026-10-14",
+            "2026-10-20"
+          ],
+          "timing_error_days": null,
+          "lead_days": null,
+          "final_state": "NONE/WATCH"
+        },
+        {
+          "scenario": "SCN-4",
+          "type": "AMBIGUOUS",
+          "expected": "FM-TPV:NEEDS_INVESTIGATION",
+          "verdict": "CORRECT_AMBIGUOUS",
+          "detected_on": "2026-10-18",
+          "window": [
+            "2026-10-13",
+            "2026-10-22"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NONE"
+        },
+        {
+          "scenario": "SCN-5",
+          "type": "NOVEL",
+          "expected": "NOVEL_CANDIDATE",
+          "verdict": "HIT",
+          "detected_on": "2026-11-05",
+          "window": [
+            "2026-10-28",
+            "2026-11-05"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NOVEL_CANDIDATE"
+        }
+      ],
+      "non_alert_failures": [],
+      "reached_investigation": [
+        "FM-ATO on APP-FRD, APP-IAM (EMERGING 2026-10-18)",
+        "FM-CAP on APP-CRD, APP-P2P (EMERGING 2026-10-28)",
+        "FM-TPV on KRI-04, VND-TKV (NEEDS_INVESTIGATION 2026-10-18)"
+      ],
+      "novel_candidates": 3
+    }
+  },
+  {
+    "key": "B_reseed",
+    "title": "B. reseed",
+    "purpose": "Same story with a different random seed: different noise, same risks.",
+    "seed": 7,
+    "offsets": {
+      "SCN-1": 14,
+      "SCN-4": 7
+    },
+    "scenarios": null,
+    "drop": null,
+    "noise_scale": 1.0,
+    "risk_present": true,
+    "days": 90,
+    "rows_total": 113909,
+    "rows": {
+      "signals/business_events": 2,
+      "signals/change_events": 146,
+      "signals/control_tests": 14,
+      "signals/customer_complaints": 1489,
+      "signals/defects": 104,
+      "signals/incidents": 54,
+      "signals/issues": 17,
+      "signals/kri_observations": 396,
+      "signals/operational_risk_events": 11,
+      "signals/security_alerts": 1346,
+      "signals/telemetry_hourly": 110160,
+      "reference/app_dependencies": 17,
+      "reference/app_process_map": 16,
+      "reference/applications": 11,
+      "reference/control_mappings": 31,
+      "reference/controls": 9,
+      "reference/failure_modes": 6,
+      "reference/kri_definitions": 7,
+      "reference/metric_definitions": 51,
+      "reference/org_units": 7,
+      "reference/processes": 6,
+      "reference/risk_themes": 5,
+      "reference/vendors": 4
+    },
+    "path": "code/data/versions/B_reseed/synthetic",
+    "evaluation": {
+      "metrics": {
+        "scenarios_total": 5,
+        "scenarios_passed": 5,
+        "detection_rate": 1.0,
+        "false_alerts": 0,
+        "mean_lead_time_days": 5.5,
+        "emerging_insights_total": 0,
+        "audit_valid": true,
+        "novel_patterns_raised": 5,
+        "novel_patterns_off_story": 4
+      },
+      "audit_valid": true,
+      "replay_seconds": 39.9,
+      "scenarios": [
+        {
+          "scenario": "SCN-1",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-ATO:EMERGING",
+          "verdict": "HIT",
+          "detected_on": "2026-10-18",
+          "window": [
+            "2026-10-17",
+            "2026-10-23"
+          ],
+          "timing_error_days": 0,
+          "lead_days": 7.0,
+          "final_state": "RESOLVING"
+        },
+        {
+          "scenario": "SCN-2",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-CAP:EMERGING",
+          "verdict": "HIT",
+          "detected_on": "2026-10-28",
+          "window": [
+            "2026-10-28",
+            "2026-10-31"
+          ],
+          "timing_error_days": 0,
+          "lead_days": 4.0,
+          "final_state": "NONE"
+        },
+        {
+          "scenario": "SCN-3",
+          "type": "NO_EMERGENCE",
+          "expected": "NO_ALERT",
+          "verdict": "CORRECT_NO_ALERT",
+          "detected_on": null,
+          "window": [
+            "2026-10-14",
+            "2026-10-20"
+          ],
+          "timing_error_days": null,
+          "lead_days": null,
+          "final_state": "NONE/WATCH"
+        },
+        {
+          "scenario": "SCN-4",
+          "type": "AMBIGUOUS",
+          "expected": "FM-TPV:NEEDS_INVESTIGATION",
+          "verdict": "CORRECT_AMBIGUOUS",
+          "detected_on": "2026-10-18",
+          "window": [
+            "2026-10-13",
+            "2026-10-22"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NONE"
+        },
+        {
+          "scenario": "SCN-5",
+          "type": "NOVEL",
+          "expected": "NOVEL_CANDIDATE",
+          "verdict": "HIT",
+          "detected_on": "2026-11-01",
+          "window": [
+            "2026-10-28",
+            "2026-11-05"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NOVEL_CANDIDATE"
+        }
+      ],
+      "non_alert_failures": [],
+      "reached_investigation": [
+        "FM-ATO on APP-FRD, APP-IAM (EMERGING 2026-10-18)",
+        "FM-CAP on APP-PGW, PRC-CARD (EMERGING 2026-10-28)",
+        "FM-TPV on KRI-04, VND-TKV (NEEDS_INVESTIGATION 2026-10-18)"
+      ],
+      "novel_candidates": 5
+    }
+  },
+  {
+    "key": "C_shifted",
+    "title": "C. shifted",
+    "purpose": "The two real risks start two weeks later than in A (account takeover from D50, capacity from D65). The duplicate debits start one week later; the vendor story does not move.",
+    "seed": 42,
+    "offsets": {
+      "SCN-1": 28,
+      "SCN-2": 14,
+      "SCN-4": 7,
+      "SCN-5": 7
+    },
+    "scenarios": null,
+    "drop": null,
+    "noise_scale": 1.0,
+    "risk_present": true,
+    "days": 90,
+    "rows_total": 113904,
+    "rows": {
+      "signals/business_events": 2,
+      "signals/change_events": 139,
+      "signals/control_tests": 14,
+      "signals/customer_complaints": 1579,
+      "signals/defects": 107,
+      "signals/incidents": 46,
+      "signals/issues": 17,
+      "signals/kri_observations": 396,
+      "signals/operational_risk_events": 11,
+      "signals/security_alerts": 1263,
+      "signals/telemetry_hourly": 110160,
+      "reference/app_dependencies": 17,
+      "reference/app_process_map": 16,
+      "reference/applications": 11,
+      "reference/control_mappings": 31,
+      "reference/controls": 9,
+      "reference/failure_modes": 6,
+      "reference/kri_definitions": 7,
+      "reference/metric_definitions": 51,
+      "reference/org_units": 7,
+      "reference/processes": 6,
+      "reference/risk_themes": 5,
+      "reference/vendors": 4
+    },
+    "path": "code/data/versions/C_shifted/synthetic",
+    "evaluation": {
+      "metrics": {
+        "scenarios_total": 5,
+        "scenarios_passed": 4,
+        "detection_rate": 0.8,
+        "false_alerts": 0,
+        "mean_lead_time_days": 6.0,
+        "emerging_insights_total": 1,
+        "audit_valid": true,
+        "novel_patterns_raised": 6,
+        "novel_patterns_off_story": 5
+      },
+      "audit_valid": true,
+      "replay_seconds": 40.3,
+      "scenarios": [
+        {
+          "scenario": "SCN-1",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-ATO:EMERGING",
+          "verdict": "HIT",
+          "detected_on": "2026-11-02",
+          "window": [
+            "2026-10-31",
+            "2026-11-06"
+          ],
+          "timing_error_days": 0,
+          "lead_days": 6.0,
+          "final_state": "RESOLVING"
+        },
+        {
+          "scenario": "SCN-2",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-CAP:EMERGING",
+          "verdict": "EARLY",
+          "detected_on": "2026-11-09",
+          "window": [
+            "2026-11-11",
+            "2026-11-14"
+          ],
+          "timing_error_days": -2,
+          "lead_days": 6.0,
+          "final_state": "EMERGING"
+        },
+        {
+          "scenario": "SCN-3",
+          "type": "NO_EMERGENCE",
+          "expected": "NO_ALERT",
+          "verdict": "CORRECT_NO_ALERT",
+          "detected_on": null,
+          "window": [
+            "2026-10-14",
+            "2026-10-20"
+          ],
+          "timing_error_days": null,
+          "lead_days": null,
+          "final_state": "NONE/WATCH"
+        },
+        {
+          "scenario": "SCN-4",
+          "type": "AMBIGUOUS",
+          "expected": "FM-TPV:NEEDS_INVESTIGATION",
+          "verdict": "CORRECT_AMBIGUOUS",
+          "detected_on": "2026-10-18",
+          "window": [
+            "2026-10-13",
+            "2026-10-22"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NONE"
+        },
+        {
+          "scenario": "SCN-5",
+          "type": "NOVEL",
+          "expected": "NOVEL_CANDIDATE",
+          "verdict": "HIT",
+          "detected_on": "2026-11-12",
+          "window": [
+            "2026-11-04",
+            "2026-11-12"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NOVEL_CANDIDATE"
+        }
+      ],
+      "non_alert_failures": [],
+      "reached_investigation": [
+        "FM-ATO on APP-FRD, APP-IAM (NEEDS_INVESTIGATION 2026-11-01)",
+        "FM-CAP on APP-CRD, APP-P2P (EMERGING 2026-11-09)",
+        "FM-TPV on KRI-04, VND-TKV (NEEDS_INVESTIGATION 2026-10-18)"
+      ],
+      "novel_candidates": 6
+    }
+  },
+  {
+    "key": "D_null",
+    "title": "D. null",
+    "purpose": "Baseline, noise and decoys only. Correct outcome: nothing reaches investigation.",
+    "seed": 42,
+    "offsets": {
+      "SCN-1": 14,
+      "SCN-4": 7
+    },
+    "scenarios": [
+      "SCN-3"
+    ],
+    "drop": null,
+    "noise_scale": 1.0,
+    "risk_present": false,
+    "days": 90,
+    "rows_total": 113736,
+    "rows": {
+      "signals/business_events": 1,
+      "signals/change_events": 134,
+      "signals/control_tests": 11,
+      "signals/customer_complaints": 1522,
+      "signals/defects": 103,
+      "signals/incidents": 40,
+      "signals/issues": 12,
+      "signals/kri_observations": 396,
+      "signals/operational_risk_events": 7,
+      "signals/security_alerts": 1180,
+      "signals/telemetry_hourly": 110160,
+      "reference/app_dependencies": 17,
+      "reference/app_process_map": 16,
+      "reference/applications": 11,
+      "reference/control_mappings": 31,
+      "reference/controls": 9,
+      "reference/failure_modes": 6,
+      "reference/kri_definitions": 7,
+      "reference/metric_definitions": 51,
+      "reference/org_units": 7,
+      "reference/processes": 6,
+      "reference/risk_themes": 5,
+      "reference/vendors": 4
+    },
+    "path": "code/data/versions/D_null/synthetic",
+    "evaluation": {
+      "metrics": {
+        "scenarios_total": 1,
+        "scenarios_passed": 1,
+        "detection_rate": 1.0,
+        "false_alerts": 0,
+        "mean_lead_time_days": null,
+        "emerging_insights_total": 0,
+        "audit_valid": true,
+        "novel_patterns_raised": 1,
+        "novel_patterns_off_story": 1
+      },
+      "audit_valid": true,
+      "replay_seconds": 33.5,
+      "scenarios": [
+        {
+          "scenario": "SCN-3",
+          "type": "NO_EMERGENCE",
+          "expected": "NO_ALERT",
+          "verdict": "CORRECT_NO_ALERT",
+          "detected_on": null,
+          "window": [
+            "2026-10-14",
+            "2026-10-20"
+          ],
+          "timing_error_days": null,
+          "lead_days": null,
+          "final_state": "NONE/WATCH"
+        }
+      ],
+      "non_alert_failures": [],
+      "reached_investigation": [],
+      "novel_candidates": 1
+    }
+  },
+  {
+    "key": "E_hard",
+    "title": "E. hard",
+    "purpose": "Security-alert feed removed and a 30% noisier background; weaker evidence.",
+    "seed": 42,
+    "offsets": {
+      "SCN-1": 14,
+      "SCN-4": 7
+    },
+    "scenarios": null,
+    "drop": "SECURITY_ALERT",
+    "noise_scale": 1.3,
+    "risk_present": true,
+    "days": 90,
+    "rows_total": 112932,
+    "rows": {
+      "signals/business_events": 2,
+      "signals/change_events": 134,
+      "signals/control_tests": 14,
+      "signals/customer_complaints": 1832,
+      "signals/defects": 141,
+      "signals/incidents": 55,
+      "signals/issues": 17,
+      "signals/kri_observations": 396,
+      "signals/operational_risk_events": 11,
+      "signals/security_alerts": 0,
+      "signals/telemetry_hourly": 110160,
+      "reference/app_dependencies": 17,
+      "reference/app_process_map": 16,
+      "reference/applications": 11,
+      "reference/control_mappings": 31,
+      "reference/controls": 9,
+      "reference/failure_modes": 6,
+      "reference/kri_definitions": 7,
+      "reference/metric_definitions": 51,
+      "reference/org_units": 7,
+      "reference/processes": 6,
+      "reference/risk_themes": 5,
+      "reference/vendors": 4
+    },
+    "path": "code/data/versions/E_hard/synthetic",
+    "evaluation": {
+      "metrics": {
+        "scenarios_total": 5,
+        "scenarios_passed": 5,
+        "detection_rate": 1.0,
+        "false_alerts": 0,
+        "mean_lead_time_days": 5.0,
+        "emerging_insights_total": 0,
+        "audit_valid": true,
+        "novel_patterns_raised": 4,
+        "novel_patterns_off_story": 2
+      },
+      "audit_valid": true,
+      "replay_seconds": 37.3,
+      "scenarios": [
+        {
+          "scenario": "SCN-1",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-ATO:EMERGING",
+          "verdict": "HIT",
+          "detected_on": "2026-10-19",
+          "window": [
+            "2026-10-17",
+            "2026-10-23"
+          ],
+          "timing_error_days": 0,
+          "lead_days": 6.0,
+          "final_state": "RESOLVING"
+        },
+        {
+          "scenario": "SCN-2",
+          "type": "TRUE_EMERGENCE",
+          "expected": "FM-CAP:EMERGING",
+          "verdict": "HIT",
+          "detected_on": "2026-10-28",
+          "window": [
+            "2026-10-28",
+            "2026-10-31"
+          ],
+          "timing_error_days": 0,
+          "lead_days": 4.0,
+          "final_state": "RESOLVING"
+        },
+        {
+          "scenario": "SCN-3",
+          "type": "NO_EMERGENCE",
+          "expected": "NO_ALERT",
+          "verdict": "CORRECT_NO_ALERT",
+          "detected_on": null,
+          "window": [
+            "2026-10-14",
+            "2026-10-20"
+          ],
+          "timing_error_days": null,
+          "lead_days": null,
+          "final_state": "NONE/WATCH"
+        },
+        {
+          "scenario": "SCN-4",
+          "type": "AMBIGUOUS",
+          "expected": "FM-TPV:NEEDS_INVESTIGATION",
+          "verdict": "CORRECT_AMBIGUOUS",
+          "detected_on": "2026-10-18",
+          "window": [
+            "2026-10-13",
+            "2026-10-22"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NONE"
+        },
+        {
+          "scenario": "SCN-5",
+          "type": "NOVEL",
+          "expected": "NOVEL_CANDIDATE",
+          "verdict": "HIT",
+          "detected_on": "2026-11-05",
+          "window": [
+            "2026-10-28",
+            "2026-11-05"
+          ],
+          "timing_error_days": 0,
+          "lead_days": null,
+          "final_state": "NOVEL_CANDIDATE"
+        }
+      ],
+      "non_alert_failures": [],
+      "reached_investigation": [
+        "FM-ATO on APP-FRD, APP-IAM (EMERGING 2026-10-19)",
+        "FM-CAP on APP-CRD, APP-P2P (EMERGING 2026-10-28)",
+        "FM-TPV on KRI-04, VND-TKV (NEEDS_INVESTIGATION 2026-10-18)"
+      ],
+      "novel_candidates": 4
+    }
+  }
+]
