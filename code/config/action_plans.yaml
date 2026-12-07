@@ -1,0 +1,101 @@
+# Category-based action plans (playbooks) per risk theme.
+# Information for humans only: these never change scores, gates or states. Shown in the UI next to each insight
+# and on the Playbooks page. Included in config_hash, so every edit is versioned with the rules.
+version: 1
+
+# Who acts, and how fast, by recommended state. Mirrors rules.yaml `sla` for display.
+escalation_ladder:
+  WATCH: "Monitor. No action required; the analyst on rotation reviews at the daily stand-up."
+  NEEDS_INVESTIGATION: "Analyst acknowledges within the SLA and requests the missing evidence before any conclusion."
+  EMERGING: "Analyst acknowledges the same day; reviewer (four-eyes) confirms or dismisses; escalate to the theme owner."
+  NOVEL_CANDIDATE: "Analyst triages; if real, a risk owner proposes a new failure mode for the taxonomy."
+
+themes:
+  RT-EXTFRAUD:
+    owner: Fraud Risk Operations
+    severity_bias: high
+    objective: Stop unauthorised money movement and protect customer accounts.
+    immediate:
+      - Confirm the attack vector with the fraud analytics lead (credential stuffing, SIM swap, device spoofing).
+      - Check step-up authentication and velocity-rule effectiveness on the affected channel.
+      - Prepare a temporary tightening of transfer limits for new payees (needs reviewer approval).
+    investigate:
+      - Pull login, OTP-delivery and device-fingerprint telemetry for the affected applications.
+      - Sample recent fraud OREs and complaints for a common pattern (channel, device, payee).
+      - Run an ad-hoc test of the fraud controls linked in the insight.
+    contain:
+      - Raise monitoring sensitivity on the affected flows; brief the contact centre.
+    escalate_when:
+      - Confirmed customer losses or a KRI turning Red.
+      - A control test fails or a control is found silently passing missing attributes.
+  RT-AVAIL:
+    owner: Site Reliability / Technology Resilience
+    severity_bias: high
+    objective: Keep critical payment services within tolerance and avoid customer-facing outages.
+    immediate:
+      - Check capacity headroom (connection pools, queues, autoscaling triggers) on the affected applications.
+      - Confirm whether a recent change or campaign explains the load (look at counter-evidence first).
+      - Put the on-call SRE on notice; verify runbooks and rollback paths.
+    investigate:
+      - Compare latency, error and saturation telemetry with the rolling baseline and the last recovery.
+      - Review recent configuration changes and downstream dependency health.
+    contain:
+      - Pre-scale or shed non-critical load; defer risky changes on the affected path.
+    escalate_when:
+      - Sev2 or higher incident, or impact tolerance for a critical business process at risk.
+  RT-TPV:
+    owner: Third-Party Risk Management
+    severity_bias: medium
+    objective: Detect and manage vendor degradation before it reaches customers.
+    immediate:
+      - Request status and RCA from the vendor; check SLA and contract obligations.
+      - "Fill monitoring gaps first: missing telemetry widens uncertainty, it is not an all-clear."
+    investigate:
+      - Correlate vendor bulletins with our token or API error telemetry and complaints.
+      - Check the date of the last vendor-SLA control test; schedule an ad-hoc test if stale.
+    contain:
+      - Activate fallback provider or degraded mode if available.
+    escalate_when:
+      - Vendor confirms an incident, or our error telemetry corroborates the degradation.
+  RT-CHANGE:
+    owner: Change Advisory Board
+    severity_bias: medium
+    objective: Prevent defective releases and configuration changes from causing harm.
+    immediate:
+      - Identify the change or release that precedes the signals; check its post-implementation review.
+      - Consider a freeze on further changes to the affected components.
+    investigate:
+      - Link defects, incidents and hotfixes to the change; check whether recovery was only temporary.
+    contain:
+      - Roll back or feature-flag off if the evidence points to the change.
+    escalate_when:
+      - Repeat incidents after a hotfix, or the change bypassed approval.
+  RT-DATA:
+    owner: Finance Operations / Data Integrity
+    severity_bias: high
+    objective: Keep ledgers, postings and settlements accurate.
+    immediate:
+      - Run an out-of-cycle reconciliation on the affected ledger or posting flow.
+      - Quantify affected customers and amounts (duplicates, refunds, breaks).
+    investigate:
+      - Trace postings end to end; look for retries, idempotency gaps or batch overlaps.
+    contain:
+      - Hold automated refunds or reversals pending review; notify customer care.
+    escalate_when:
+      - Customer funds are affected or reconciliation breaks persist beyond one cycle.
+
+# Used for novel patterns and anything without a mapped theme.
+default:
+  owner: Operational Risk (second line)
+  severity_bias: medium
+  objective: Understand an unmapped pattern before it becomes a known loss.
+  immediate:
+    - "Triage the cluster: are these signals truly related, or coincidental?"
+    - Identify the closest known failure mode and why it does not fit.
+  investigate:
+    - Interview the owners of the affected applications and processes.
+    - Decide whether to propose a new failure mode for the taxonomy.
+  contain:
+    - Add temporary monitoring on the involved entities.
+  escalate_when:
+    - The pattern persists or grows over the next review cycle.
