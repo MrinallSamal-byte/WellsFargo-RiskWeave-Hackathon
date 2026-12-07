@@ -1,0 +1,21 @@
+services:
+  riskweave:
+    build: .
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env.example
+    volumes:
+      - riskweave_var:/app/var
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+volumes:
+  riskweave_var:
+  ollama_data:
