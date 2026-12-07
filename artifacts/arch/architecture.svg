@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1962" width="1200" height="1962" font-family="'Noto Sans', Inter, system-ui, sans-serif">
+<title>RiskWeave architecture: records arrive, are cleaned, analysed over time, connected, scored, explained and shown to a person who decides</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#475569"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#047857"/></marker></defs>
+<rect width="1200" height="1962" fill="#FFFFFF"/>
+<text x="32.0" y="50.0" font-size="30" fill="#0F172A" font-weight="700" text-anchor="start">How RiskWeave works</text>
+<text x="32.0" y="80.0" font-size="16.5" fill="#556275" font-weight="400" text-anchor="start">Many small signals go in, one explained risk comes out, and a person decides.</text>
+<rect x="44.0" y="104.0" width="856.0" height="160.0" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="62.0" y="135.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">What arrives</text>
+<text x="204.0" y="134.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">11 streams of records, from CSV files or the API</text>
+<rect x="62.0" y="150.0" width="82.6" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="103.3" y="169.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Incidents</text>
+<rect x="152.6" y="150.0" width="167.7" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="236.5" y="169.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Risk events and losses</text>
+<rect x="328.3" y="150.0" width="63.4" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="360.0" y="169.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Issues</text>
+<rect x="399.7" y="150.0" width="105.7" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="452.6" y="169.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Control tests</text>
+<rect x="513.4" y="150.0" width="158.1" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="592.4" y="169.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Risk indicators (KRIs)</text>
+<rect x="679.5" y="150.0" width="131.6" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="745.3" y="169.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Software defects</text>
+<rect x="62.0" y="186.0" width="79.2" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="101.6" y="205.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Changes</text>
+<rect x="149.2" y="186.0" width="115.1" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="206.8" y="205.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Security alerts</text>
+<rect x="272.3" y="186.0" width="162.5" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="353.6" y="205.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Customer complaints</text>
+<rect x="442.8" y="186.0" width="126.7" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="506.2" y="205.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Business events</text>
+<rect x="577.5" y="186.0" width="182.5" height="28.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="668.8" y="205.0" font-size="14" fill="#0F172A" font-weight="400" text-anchor="middle">Hourly service telemetry</text>
+<text x="62.0" y="249.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">Plus a map of the bank: applications, processes, vendors, teams, controls and how they depend on each other.</text>
+<path d="M472.0 267 V 290" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="44.0" y="294.0" width="856.0" height="168.0" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<circle cx="74" cy="324" r="15" fill="#1E3A8A"/>
+<text x="74.0" y="329.5" font-size="15.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<text x="98.0" y="331.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">Collect and clean</text>
+<text x="277.6" y="330.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">One simulated day at a time</text>
+<rect x="62.0" y="350.0" width="148.0" height="98.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="136.0" y="372.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="middle">Release</text>
+<text x="136.0" y="393.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">only what was</text>
+<text x="136.0" y="411.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">known by that day</text>
+<path d="M212 393 H 227" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="230.0" y="350.0" width="148.0" height="98.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="304.0" y="372.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="middle">Standardise</text>
+<text x="304.0" y="393.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">map each source to</text>
+<text x="304.0" y="411.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">one common shape</text>
+<path d="M380 393 H 395" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="398.0" y="350.0" width="148.0" height="98.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="472.0" y="372.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="middle">Protect</text>
+<text x="472.0" y="393.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">mask emails, phone</text>
+<text x="472.0" y="411.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">and card numbers</text>
+<path d="M548 393 H 563" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="566.0" y="350.0" width="148.0" height="98.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="640.0" y="372.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="middle">Check</text>
+<text x="640.0" y="393.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">set bad records</text>
+<text x="640.0" y="411.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">aside, with the</text>
+<text x="640.0" y="429.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">reason</text>
+<path d="M716 393 H 731" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="734.0" y="350.0" width="148.0" height="98.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="808.0" y="372.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="middle">Tidy</text>
+<text x="808.0" y="393.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">handle duplicates,</text>
+<text x="808.0" y="411.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">updates and late</text>
+<text x="808.0" y="429.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="middle">reports</text>
+<path d="M239.0 465 V 488" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M705.0 465 V 488" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="44.0" y="492.0" width="390.0" height="244.0" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<circle cx="74" cy="522" r="15" fill="#1E3A8A"/>
+<text x="74.0" y="527.5" font-size="15.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="98.0" y="529.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">Spot change over time</text>
+<circle cx="67" cy="561" r="2.8" fill="#1E3A8A"/>
+<text x="78.0" y="566.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Learn what is normal from the past 14 days</text>
+<circle cx="67" cy="588" r="2.8" fill="#1E3A8A"/>
+<text x="78.0" y="593.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Group unusual hours and days into episodes</text>
+<circle cx="67" cy="615" r="2.8" fill="#1E3A8A"/>
+<text x="78.0" y="620.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Find bursts of alerts and complaints</text>
+<circle cx="67" cy="642" r="2.8" fill="#1E3A8A"/>
+<text x="78.0" y="647.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Test whether things are getting worse</text>
+<circle cx="67" cy="669" r="2.8" fill="#1E3A8A"/>
+<text x="78.0" y="674.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Note missing readings</text>
+<rect x="510.0" y="492.0" width="390.0" height="244.0" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<circle cx="540.0" cy="522" r="15" fill="#1E3A8A"/>
+<text x="540.0" y="527.5" font-size="15.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="564.0" y="529.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">Connect the records</text>
+<circle cx="533.0" cy="561" r="2.8" fill="#1E3A8A"/>
+<text x="544.0" y="566.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Link each record to systems, processes and</text>
+<text x="544.0" y="586.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">controls</text>
+<circle cx="533.0" cy="608" r="2.8" fill="#1E3A8A"/>
+<text x="544.0" y="613.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Match its wording to known types of risk</text>
+<circle cx="533.0" cy="635" r="2.8" fill="#1E3A8A"/>
+<text x="544.0" y="640.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Follow dependencies between systems</text>
+<circle cx="533.0" cy="662" r="2.8" fill="#1E3A8A"/>
+<text x="544.0" y="667.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Note what happened before what</text>
+<circle cx="533.0" cy="689" r="2.8" fill="#1E3A8A"/>
+<text x="544.0" y="694.0" font-size="14.5" fill="#334155" font-weight="400" text-anchor="start">Mark planned events, contradictions and fixes</text>
+<text x="530.0" y="720.0" font-size="13.5" fill="#1E3A8A" font-weight="700" text-anchor="start">8 linkers build a graph you can read as of any day</text>
+<path d="M437.0 604 H 506.0" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="472.0" y="592.0" font-size="13.5" fill="#556275" font-weight="400" text-anchor="middle">episodes</text>
+<path d="M239.0 739 V 762" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M705.0 739 V 762" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="44.0" y="766.0" width="856.0" height="388.0" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<circle cx="74" cy="796" r="15" fill="#1E3A8A"/>
+<text x="74.0" y="801.5" font-size="15.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<text x="98.0" y="803.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">Detect</text>
+<text x="176.4" y="802.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">Is a risk building up? Statistics and fixed rules, no language model</text>
+<rect x="62.0" y="822.0" width="257.3" height="124.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="74.0" y="846.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">a. Group</text>
+<text x="74.0" y="869.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Evidence for one type of risk across</text>
+<text x="74.0" y="887.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">connected systems, over the last 21</text>
+<text x="74.0" y="906.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">days</text>
+<path d="M322.3333333333333 884.0 H 339.3333333333333" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="343.3" y="822.0" width="257.3" height="124.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="355.3" y="846.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">b. Weigh each record</text>
+<text x="355.3" y="869.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Severity × link strength × source</text>
+<text x="355.3" y="887.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">trust × age. Explained or disputed</text>
+<text x="355.3" y="906.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">records count less</text>
+<path d="M603.6666666666666 884.0 H 620.6666666666666" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="624.7" y="822.0" width="257.3" height="124.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="636.7" y="846.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">c. Score</text>
+<text x="636.7" y="869.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Volume, variety, independence,</text>
+<text x="636.7" y="887.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">persistence, trend, weak controls,</text>
+<text x="636.7" y="906.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">spread and impact, minus</text>
+<text x="636.7" y="924.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">counter-evidence</text>
+<rect x="62.0" y="970.0" width="257.3" height="124.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="74.0" y="994.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">d. Show the doubt</text>
+<text x="74.0" y="1017.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Low, middle and high estimate: drop</text>
+<text x="74.0" y="1035.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">shaky evidence, or assume the gaps</text>
+<text x="74.0" y="1054.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">hide bad news</text>
+<path d="M322.3333333333333 1032.0 H 339.3333333333333" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="343.3" y="970.0" width="257.3" height="124.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="355.3" y="994.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">e. Safety checks</text>
+<text x="355.3" y="1017.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">G1 to G6: 3+ records, 3+ kinds of</text>
+<text x="355.3" y="1035.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">source, 3+ days, no single one</text>
+<text x="355.3" y="1054.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">dominating, not outweighed, not</text>
+<text x="355.3" y="1072.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">telemetry alone</text>
+<path d="M603.6666666666666 1032.0 H 620.6666666666666" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="624.7" y="970.0" width="257.3" height="124.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="636.7" y="994.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">f. Set the status</text>
+<text x="636.7" y="1017.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Emerging: even the low estimate is</text>
+<text x="636.7" y="1035.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">high. Unclear: Needs investigation.</text>
+<text x="636.7" y="1054.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Weaker: Watch. No day-to-day</text>
+<text x="636.7" y="1072.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">flipping</text>
+<path d="M753.3333333333333 948 V 958 H 190.66666666666666 V 967" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="62.0" y="1108.0" width="820.0" height="40.0" rx="10" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="76.0" y="1133.5" font-size="14.5" fill="#1E3A8A" font-weight="700" text-anchor="start">New patterns:</text>
+<text x="184.6" y="1133.5" font-size="14" fill="#334155" font-weight="400" text-anchor="start">records no known risk explains are clustered; a lasting cluster is flagged for a person to name.</text>
+<path d="M472.0 1157 V 1180" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="44.0" y="1184.0" width="856.0" height="268.0" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<circle cx="74" cy="1214" r="15" fill="#1E3A8A"/>
+<text x="74.0" y="1219.5" font-size="15.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">5</text>
+<text x="98.0" y="1221.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">Explain</text>
+<text x="183.0" y="1220.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">Every raised risk becomes a versioned case file</text>
+<rect x="62.0" y="1238.0" width="257.3" height="146.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="74.0" y="1262.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">Why it was raised</text>
+<circle cx="77.0" cy="1283" r="2.8" fill="#1E3A8A"/>
+<text x="88.0" y="1288.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Timeline of what happened</text>
+<circle cx="77.0" cy="1306" r="2.8" fill="#1E3A8A"/>
+<text x="88.0" y="1311.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Path through the graph</text>
+<circle cx="77.0" cy="1329" r="2.8" fill="#1E3A8A"/>
+<text x="88.0" y="1334.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">What each factor added</text>
+<circle cx="77.0" cy="1352" r="2.8" fill="#1E3A8A"/>
+<text x="88.0" y="1357.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">The records themselves</text>
+<rect x="343.3" y="1238.0" width="257.3" height="146.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="355.3" y="1262.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">Why it might be wrong</text>
+<circle cx="358.3333333333333" cy="1283" r="2.8" fill="#1E3A8A"/>
+<text x="369.3" y="1288.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Counter-evidence</text>
+<circle cx="358.3333333333333" cy="1306" r="2.8" fill="#1E3A8A"/>
+<text x="369.3" y="1311.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Range of confidence</text>
+<circle cx="358.3333333333333" cy="1329" r="2.8" fill="#1E3A8A"/>
+<text x="369.3" y="1334.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Open questions</text>
+<circle cx="358.3333333333333" cy="1352" r="2.8" fill="#1E3A8A"/>
+<text x="369.3" y="1357.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Missing or late data</text>
+<rect x="624.7" y="1238.0" width="257.3" height="146.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="636.7" y="1262.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">What it means</text>
+<circle cx="639.6666666666666" cy="1283" r="2.8" fill="#1E3A8A"/>
+<text x="650.7" y="1288.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Services that could be hit</text>
+<circle cx="639.6666666666666" cy="1306" r="2.8" fill="#1E3A8A"/>
+<text x="650.7" y="1311.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Controls to test, next steps</text>
+<circle cx="639.6666666666666" cy="1329" r="2.8" fill="#1E3A8A"/>
+<text x="650.7" y="1334.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Risk score and forecast (advice</text>
+<text x="650.7" y="1352.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">only)</text>
+<circle cx="639.6666666666666" cy="1370" r="2.8" fill="#1E3A8A"/>
+<text x="650.7" y="1375.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Evidence pack to download</text>
+<rect x="62.0" y="1396.0" width="820.0" height="42.0" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="76.0" y="1422.0" font-size="13.5" fill="#7C2D12" font-weight="400" text-anchor="start">Summary text comes from a fixed template. An optional AI model can rewrite it; citations and numbers are checked.</text>
+<path d="M472.0 1455 V 1478" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="44.0" y="1482.0" width="856.0" height="172.0" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<circle cx="74" cy="1512" r="15" fill="#1E3A8A"/>
+<text x="74.0" y="1517.5" font-size="15.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<text x="98.0" y="1519.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">Show</text>
+<text x="163.9" y="1518.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">Web page (React) and server (Python, FastAPI) on port 8080</text>
+<rect x="62.0" y="1536.0" width="257.3" height="76.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="74.0" y="1558.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">Monitor</text>
+<text x="74.0" y="1581.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Risk Radar · Signals · Data Health</text>
+<rect x="343.3" y="1536.0" width="257.3" height="76.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="355.3" y="1558.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">Investigate</text>
+<text x="355.3" y="1581.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Risk detail · Knowledge Graph ·</text>
+<text x="355.3" y="1599.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Controls · Playbooks</text>
+<rect x="624.7" y="1536.0" width="257.3" height="76.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="636.7" y="1558.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">Govern</text>
+<text x="636.7" y="1581.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Human oversight · Audit Trail ·</text>
+<text x="636.7" y="1599.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Evaluation · How it works</text>
+<text x="62.0" y="1637.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">The page reads from the API and updates live. Roles are for the demonstration; there is no real sign-in.</text>
+<path d="M472.0 1657 V 1680" fill="none" stroke="#475569" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="44.0" y="1684.0" width="856.0" height="190.0" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="1.4"/>
+<circle cx="74" cy="1714" r="15" fill="#047857"/>
+<text x="74.0" y="1719.5" font-size="15.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">7</text>
+<text x="98.0" y="1721.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">A person decides</text>
+<text x="276.3" y="1720.0" font-size="14" fill="#556275" font-weight="400" text-anchor="start">The system never confirms or acts on its own</text>
+<rect x="62.0" y="1738.0" width="402.0" height="74.0" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.4"/>
+<text x="74.0" y="1760.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">Analyst</text>
+<text x="74.0" y="1782.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Acknowledge, investigate, ask for information, challenge a</text>
+<text x="74.0" y="1800.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">record, add notes, escalate or dismiss</text>
+<rect x="480.0" y="1738.0" width="402.0" height="74.0" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.4"/>
+<text x="492.0" y="1760.0" font-size="15" fill="#0F172A" font-weight="700" text-anchor="start">Reviewer</text>
+<text x="492.0" y="1782.0" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">Everything an analyst can, and also approve an escalation,</text>
+<text x="492.0" y="1800.5" font-size="13.5" fill="#334155" font-weight="400" text-anchor="start">confirm the risk or reopen it</text>
+<text x="62.0" y="1836.0" font-size="14" fill="#047857" font-weight="700" text-anchor="start">Feedback: a challenged record counts for less and the risk is re-scored at once. A dismissed risk stays quiet unless</text>
+<text x="62.0" y="1856.0" font-size="14" fill="#047857" font-weight="700" text-anchor="start">clearly stronger new evidence arrives.</text>
+<path d="M42 1779 H 20 V 960.0 H 40" fill="none" stroke="#047857" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#g)"/>
+<text transform="translate(14 1370) rotate(-90)" font-size="14" font-weight="700" fill="#047857" text-anchor="middle">feedback</text>
+<rect x="924.0" y="104.0" width="252.0" height="1770.0" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="940.0" y="135.0" font-size="19.5" fill="#0F172A" font-weight="700" text-anchor="start">Behind the steps</text>
+<rect x="936.0" y="156.0" width="228.0" height="100.0" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="948.0" y="181.0" font-size="15" fill="#1E3A8A" font-weight="700" text-anchor="start">Data and secrets</text>
+<text x="948.0" y="204.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">All data is synthetic. No keys</text>
+<text x="948.0" y="224.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">are stored in the code. It runs</text>
+<text x="948.0" y="244.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">with no internet.</text>
+<rect x="936.0" y="294.0" width="228.0" height="120.0" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="948.0" y="319.0" font-size="15" fill="#1E3A8A" font-weight="700" text-anchor="start">Simulated clock</text>
+<text x="948.0" y="342.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">One day per step, 90 days.</text>
+<text x="948.0" y="362.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Nothing from the future can</text>
+<text x="948.0" y="382.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">be seen. The same data and</text>
+<text x="948.0" y="402.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">rules give the same result.</text>
+<rect x="936.0" y="766.0" width="228.0" height="120.0" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="948.0" y="791.0" font-size="15" fill="#1E3A8A" font-weight="700" text-anchor="start">Rules in YAML files</text>
+<text x="948.0" y="814.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Weights, thresholds, safety</text>
+<text x="948.0" y="834.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">checks, risk types and word</text>
+<text x="948.0" y="854.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">lists. Each score records its</text>
+<text x="948.0" y="874.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">rules version.</text>
+<rect x="936.0" y="962.0" width="228.0" height="140.0" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="948.0" y="987.0" font-size="15" fill="#1E3A8A" font-weight="700" text-anchor="start">Separate answer check</text>
+<text x="948.0" y="1010.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Only the test harness reads</text>
+<text x="948.0" y="1030.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">the expected answers. It</text>
+<text x="948.0" y="1050.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">compares RiskWeave with 3</text>
+<text x="948.0" y="1070.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">simple methods. Detection</text>
+<text x="948.0" y="1090.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">never sees them.</text>
+<rect x="936.0" y="1184.0" width="228.0" height="140.0" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="948.0" y="1209.0" font-size="15" fill="#1E3A8A" font-weight="700" text-anchor="start">Database (SQLite)</text>
+<text x="948.0" y="1232.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Records, the graph, daily</text>
+<text x="948.0" y="1252.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">scores, every version of every</text>
+<text x="948.0" y="1272.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">case file, and every review.</text>
+<text x="948.0" y="1292.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Each day is saved as one</text>
+<text x="948.0" y="1312.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">transaction.</text>
+<rect x="936.0" y="1684.0" width="228.0" height="100.0" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+<text x="948.0" y="1709.0" font-size="15" fill="#1E3A8A" font-weight="700" text-anchor="start">Audit log</text>
+<text x="948.0" y="1732.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Every change is added to the</text>
+<text x="948.0" y="1752.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">end and chained by hash, so</text>
+<text x="948.0" y="1772.0" font-size="14" fill="#334155" font-weight="400" text-anchor="start">tampering shows.</text>
+<rect x="32.0" y="1892.0" width="1144.0" height="46.0" rx="10" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="604.0" y="1921.0" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Everything runs in one Docker container  ·  decision support only  ·  offline by default</text>
+</svg>
