@@ -1,0 +1,191 @@
+version: 1
+sources:
+  ISSUE:
+    source_system: grc
+    csv_file: issues.csv
+    id_field: issue_id
+    version_field: version
+    event_time_field: opened_at
+    available_at_field: reported_at
+    event_end_field: closed_at
+    title_field: title
+    description_field: description
+    category_field: category
+    severity_field: severity
+    severity_map: issue
+    status_field: status
+    entity_refs:
+      application: {field: app_ids, split: ";"}
+      control: {field: control_ids, split: ";"}
+      org_unit: {field: owner_ou}
+    metrics: {}
+
+  ORE:
+    source_system: grc
+    csv_file: operational_risk_events.csv
+    id_field: ore_id
+    event_time_field: event_date
+    available_at_field: reported_at
+    title_field: title
+    description_field: description
+    category_field: event_type
+    severity_map: ore
+    status_field: status
+    entity_refs:
+      application: {field: app_ids, split: ";"}
+      process: {field: process_ids, split: ";"}
+    metrics:
+      gross_loss_amount: gross_loss_amount
+      recovery_amount: recovery_amount
+
+  INCIDENT:
+    source_system: itsm
+    csv_file: incidents.csv
+    id_field: incident_id
+    version_field: version
+    event_time_field: start_time
+    available_at_field: reported_at
+    event_end_field: end_time
+    title_field: title
+    description_field: description
+    category_field: root_cause_category
+    severity_field: severity
+    severity_map: incident
+    status_field: status
+    entity_refs:
+      application: {field: app_ids, split: ";"}
+      vendor: {field: vendor_ids, split: ";"}
+      change: {field: linked_change_id}
+    metrics:
+      customers_affected: customers_affected
+
+  CONTROL_TEST:
+    source_system: grc
+    csv_file: control_tests.csv
+    id_field: test_id
+    event_time_field: test_date
+    available_at_field: reported_at
+    title_template: "Control test {control_id}: {result}"
+    description_field: tester_notes
+    category_field: result
+    severity_field: result
+    severity_map: control_test
+    status_field: result
+    entity_refs:
+      control: {field: control_id}
+    metrics:
+      sample_size: sample_size
+      exceptions: exceptions
+
+  DEFECT:
+    source_system: alm
+    csv_file: defects.csv
+    id_field: defect_id
+    event_time_field: created_at
+    available_at_field: reported_at
+    title_field: title
+    description_field: description
+    category_field: component
+    severity_field: priority
+    severity_map: defect
+    status_field: status
+    entity_refs:
+      application: {field: app_id}
+      change: {field: fixed_in_change_id}
+    metrics: {}
+
+  KRI:
+    source_system: grc
+    csv_file: kri_observations.csv
+    id_field: obs_id
+    event_time_field: period_end
+    available_at_field: reported_at
+    title_template: "KRI {kri_id} {rag} ({value})"
+    description_field: commentary
+    category_field: rag
+    severity_field: rag
+    severity_map: kri
+    status_field: rag
+    entity_refs:
+      kri: {field: kri_id}
+    metrics:
+      kri_value: value
+
+  SECURITY_ALERT:
+    source_system: siem
+    csv_file: security_alerts.csv
+    id_field: alert_id
+    event_time_field: detected_at
+    available_at_field: reported_at
+    title_template: "{alert_type} alert on {app_id}"
+    description_field: analyst_note
+    category_field: alert_type
+    severity_field: severity
+    severity_map: security_alert
+    status_field: status
+    entity_refs:
+      application: {field: app_id}
+    metrics:
+      count_events: count_events
+      src_asn: src_asn
+
+  COMPLAINT:
+    source_system: crm
+    csv_file: customer_complaints.csv
+    id_field: complaint_id
+    event_time_field: received_at
+    available_at_field: reported_at
+    title_template: "{product} complaint ({channel})"
+    description_field: text
+    category_field: category
+    severity_field: resolution_code
+    severity_map: complaint
+    status_field: resolution_status
+    entity_refs:
+      application: {field: app_id}
+    metrics: {}
+
+  CHANGE:
+    source_system: itsm
+    csv_file: change_events.csv
+    id_field: change_id
+    event_time_field: actual_start
+    fallback_event_time_field: planned_start
+    available_at_field: reported_at
+    title_field: title
+    description_field: description
+    category_field: change_type
+    severity_field: risk_rating
+    severity_map: change
+    status_field: outcome
+    entity_refs:
+      application: {field: app_id}
+      org_unit: {field: approved_by_ou}
+    metrics: {}
+
+  BUSINESS_EVENT:
+    source_system: ops
+    csv_file: business_events.csv
+    id_field: event_id
+    event_time_field: start_time
+    available_at_field: reported_at
+    event_end_field: end_time
+    title_field: title
+    description_field: description
+    category_field: event_type
+    severity_map: business_event
+    status_field: event_type
+    entity_refs:
+      application: {field: app_ids, split: ";"}
+    metrics:
+      expected_volume_uplift_pct: expected_volume_uplift_pct
+
+  TELEMETRY:
+    source_system: apm
+    csv_file: telemetry_hourly.csv
+    event_time_field: ts
+    available_at_field: ts
+    entity_field: app_id
+    metric_field: metric_id
+    value_field: value
+    unit_field: unit
