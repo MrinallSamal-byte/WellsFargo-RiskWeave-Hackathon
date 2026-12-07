@@ -1,0 +1,8 @@
+kri_id,name,unit,direction,amber,red,frequency,monitors
+KRI-01,Confirmed account-takeover cases,count/week,up_is_bad,4.0,10.0,weekly,FM-ATO
+KRI-02,Fraud alerts untriaged > 4h,count/day,up_is_bad,50.0,120.0,daily,CTL-FRD-05
+KRI-03,Payment gateway p95 latency,ms/day,up_is_bad,800.0,1500.0,daily,FM-CAP;APP-PGW
+KRI-04,Tokenisation vendor p95 latency,ms/week,up_is_bad,300.0,600.0,weekly,FM-TPV;VND-TKV
+KRI-05,Ledger reconciliation breaks,count/day,up_is_bad,5.0,20.0,daily,CTL-REC-01
+KRI-06,Failed login rate,pct/day,up_is_bad,4.0,8.0,daily,FM-ATO;APP-IAM
+KRI-07,Change failure rate,pct/week,up_is_bad,15.0,25.0,weekly,FM-CHG

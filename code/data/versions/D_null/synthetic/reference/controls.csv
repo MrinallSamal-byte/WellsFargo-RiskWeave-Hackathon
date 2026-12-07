@@ -1,0 +1,10 @@
+control_id,name,control_type,frequency_days,owner_ou
+CTL-IAM-01,Step-up OTP for high-risk logins,preventive,30,OU-CSO
+CTL-FRD-03,Device binding & P2P velocity rule,preventive,14,OU-FRO
+CTL-FRD-05,Fraud alert triage within 4h,detective,14,OU-FRO
+CTL-SEC-02,Credential-stuffing / bot detection (WAF),detective,30,OU-CSO
+CTL-CAP-01,Gateway autoscaling policy,preventive,30,OU-PLE
+CTL-CAP-02,DB pool saturation alerting,detective,30,OU-PLE
+CTL-CHG-01,Change approval & post-implementation review,preventive,30,OU-PLE
+CTL-TPV-01,Vendor SLA monitoring,detective,14,OU-TPM
+CTL-REC-01,Daily ledger reconciliation,detective,7,OU-FIN
