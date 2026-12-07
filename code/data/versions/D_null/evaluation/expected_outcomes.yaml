@@ -1,0 +1,173 @@
+seed: 42
+variant: null
+timeline:
+  start: '2026-09-01T00:00:00Z'
+  end: '2026-11-29T23:59:59Z'
+  day1: '2026-09-01'
+version:
+  scenario_offsets:
+    SCN-1: 14
+    SCN-4: 7
+  scenarios_enabled:
+  - SCN-3
+  dropped_sources: null
+  noise_scale: 1.0
+  num_days: 90
+scenarios:
+- id: SCN-3
+  outcome: NO_EMERGENCE
+  priority: P0
+  forbidden_states:
+  - EMERGING
+  - NEEDS_INVESTIGATION
+  failure_modes:
+  - FM-CAP
+  - FM-CNP
+  - FM-ATO
+  evidence_period:
+  - '2026-10-14'
+  - '2026-10-20'
+  must_decay_to_none_by: '2026-10-23'
+  expected_entities_any_of:
+  - - APP-PGW
+    - APP-CRD
+    - APP-P2P
+    - APP-MKT
+  planted_records:
+  - ALT-00401
+  - ALT-00782
+  - ALT-00843
+  - CMP-00024
+  - CMP-00042
+  - CMP-00093
+  - CMP-00115
+  - CMP-00136
+  - CMP-00154
+  - CMP-00181
+  - CMP-00217
+  - CMP-00293
+  - CMP-00294
+  - CMP-00314
+  - CMP-00343
+  - CMP-00356
+  - CMP-00360
+  - CMP-00373
+  - CMP-00426
+  - CMP-00445
+  - CMP-00536
+  - CMP-00552
+  - CMP-00651
+  - CMP-00655
+  - CMP-00668
+  - CMP-00677
+  - CMP-00682
+  - CMP-00687
+  - CMP-00703
+  - CMP-00723
+  - CMP-00779
+  - CMP-00787
+  - CMP-00827
+  - CMP-00851
+  - CMP-00884
+  - CMP-00896
+  - CMP-00929
+  - CMP-00939
+  - CMP-00942
+  - CMP-00989
+  - CMP-00990
+  - CMP-01000
+  - CMP-01068
+  - CMP-01076
+  - CMP-01091
+  - CMP-01101
+  - CMP-01195
+  - CMP-01212
+  - CMP-01257
+  - CMP-01262
+  - CMP-01273
+  - CMP-01288
+  - CMP-01331
+  - CMP-01398
+  - CMP-01401
+  - CMP-01421
+  - CMP-01445
+  - CMP-01448
+  - CMP-01478
+  - CMP-01488
+  - CMP-01512
+  - CT-00008
+  - DEF-00022
+  - EVT-00001
+  - INC-00029
+  - KRI-OBS-00283
+  planted_series:
+  - series: APP-CRD:latency_p95_ms
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-CRD:request_count
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-MKT:latency_p95_ms
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-MKT:request_count
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-P2P:latency_p95_ms
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-P2P:request_count
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-PGW:db_pool_utilization_pct
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-PGW:latency_p95_ms
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+  - series: APP-PGW:request_count
+    from: '2026-10-14T00:00:00Z'
+    to: '2026-10-20T23:00:00Z'
+non_alerts:
+- id: NL-1
+  date: '2026-09-12'
+  entities:
+  - APP-P2P
+  confused_fm: FM-ATO
+- id: NL-2
+  date: '2026-09-17'
+  entities:
+  - APP-WEB
+  confused_fm: FM-CAP
+- id: NL-3
+  date: '2026-09-27'
+  entities:
+  - APP-WEB
+  confused_fm: FM-DDOS
+- id: NL-4
+  dates:
+  - '2026-09-09'
+  - '2026-10-17'
+  entities:
+  - APP-NTF
+  confused_fm: FM-CAP
+- id: NL-5
+  dates:
+  - '2026-09-08'
+  - '2026-09-19'
+  entities:
+  - APP-CRM
+  - APP-MKT
+  - APP-NTF
+  confused_fm: FM-CHG
+- id: NL-6
+  date: '2026-10-22'
+  entities:
+  - APP-CRD
+  confused_fm: FM-CNP
+- id: NL-7
+  date: '2026-10-17'
+  entities:
+  - APP-IAM
+  - APP-WEB
+  kind: FEED_SILENCE
