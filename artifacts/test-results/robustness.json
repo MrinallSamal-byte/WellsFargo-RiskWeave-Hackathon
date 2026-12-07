@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 42,
+    "duration_s": 47.47,
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_time_days": 5.5,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "audit_valid": true
+  },
+  {
+    "seed": 7,
+    "duration_s": 42.94,
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_time_days": 5.5,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "audit_valid": true
+  },
+  {
+    "seed": 123,
+    "duration_s": 41.25,
+    "passed": 5,
+    "total": 5,
+    "false_alerts": 0,
+    "mean_lead_time_days": 5.5,
+    "verdicts": {
+      "SCN-1": "HIT",
+      "SCN-2": "HIT",
+      "SCN-3": "CORRECT_NO_ALERT",
+      "SCN-4": "CORRECT_AMBIGUOUS",
+      "SCN-5": "HIT"
+    },
+    "audit_valid": true
+  }
+]
