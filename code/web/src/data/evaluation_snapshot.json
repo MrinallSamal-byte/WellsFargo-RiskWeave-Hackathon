@@ -1,0 +1,1357 @@
+{
+  "results": {
+    "replay_duration_s": 39.22,
+    "determinism_hash": "7715020e3e178048ef9d42fa827895bf0fb35d2c63d207cc77d85289fb3a924d",
+    "audit_valid": true,
+    "metrics": {
+      "scenarios_total": 5,
+      "scenarios_passed": 5,
+      "detection_rate": 1.0,
+      "false_alerts": 0,
+      "mean_lead_time_days": 5.5,
+      "emerging_insights_total": 0,
+      "audit_valid": true,
+      "novel_patterns_raised": 3,
+      "novel_patterns_off_story": 2
+    },
+    "verdicts": [
+      {
+        "scenario_id": "SCN-1",
+        "outcome_type": "TRUE_EMERGENCE",
+        "priority": "P0",
+        "expected": "FM-ATO:EMERGING",
+        "actual_state": "EMERGING",
+        "window_start": "2026-10-17",
+        "window_end": "2026-10-23",
+        "became_significant_at": "2026-10-18",
+        "lead_time_days": 7.0,
+        "verdict": "HIT",
+        "details": "Entities=['APP-MOB', 'APP-FRD', 'APP-IAM', 'APP-P2P', 'PRC-LOGIN']",
+        "insight_id": "INS-d097c689",
+        "p_at_detection": 0.807207
+      },
+      {
+        "scenario_id": "SCN-2",
+        "outcome_type": "TRUE_EMERGENCE",
+        "priority": "P1",
+        "expected": "FM-CAP:EMERGING",
+        "actual_state": "EMERGING",
+        "window_start": "2026-10-28",
+        "window_end": "2026-10-31",
+        "became_significant_at": "2026-10-28",
+        "lead_time_days": 4.0,
+        "verdict": "HIT",
+        "details": "Entities=['KRI-03', 'APP-CRD', 'APP-P2P', 'APP-PGW', 'PRC-CARD']",
+        "insight_id": "INS-efb0fa77",
+        "p_at_detection": 0.751846
+      },
+      {
+        "scenario_id": "SCN-3",
+        "outcome_type": "NO_EMERGENCE",
+        "priority": "P0",
+        "expected": "NO_ALERT",
+        "actual_state": "NONE/WATCH",
+        "window_start": "2026-10-14",
+        "window_end": "2026-10-20",
+        "became_significant_at": null,
+        "lead_time_days": null,
+        "verdict": "CORRECT_NO_ALERT",
+        "details": "Campaign anomalies explained and suppressed",
+        "insight_id": null,
+        "p_at_detection": null
+      },
+      {
+        "scenario_id": "SCN-4",
+        "outcome_type": "AMBIGUOUS",
+        "priority": "P0",
+        "expected": "FM-TPV:NEEDS_INVESTIGATION",
+        "actual_state": "NEEDS_INVESTIGATION",
+        "window_start": "2026-10-13",
+        "window_end": "2026-10-22",
+        "became_significant_at": "2026-10-18",
+        "lead_time_days": null,
+        "verdict": "CORRECT_AMBIGUOUS",
+        "details": "",
+        "insight_id": "INS-27b736ea",
+        "p_at_detection": 0.074704
+      },
+      {
+        "scenario_id": "SCN-5",
+        "outcome_type": "NOVEL",
+        "priority": "P1",
+        "expected": "NOVEL_CANDIDATE",
+        "actual_state": "NOVEL_CANDIDATE",
+        "window_start": "2026-10-28",
+        "window_end": "2026-11-05",
+        "became_significant_at": "2026-11-05",
+        "lead_time_days": null,
+        "verdict": "HIT",
+        "details": "12 of 15 records in the pattern that day were planted for this story",
+        "insight_id": "INS-6b496178",
+        "p_at_detection": null
+      }
+    ],
+    "non_alert_checks": [
+      {
+        "id": "NL-1",
+        "ok": true,
+        "detail": "No alert"
+      },
+      {
+        "id": "NL-2",
+        "ok": true,
+        "detail": "No alert"
+      },
+      {
+        "id": "NL-3",
+        "ok": true,
+        "detail": "No alert"
+      },
+      {
+        "id": "NL-4",
+        "ok": true,
+        "detail": "No alert"
+      },
+      {
+        "id": "NL-5",
+        "ok": true,
+        "detail": "No alert"
+      },
+      {
+        "id": "NL-6",
+        "ok": true,
+        "detail": "No alert"
+      },
+      {
+        "id": "NL-7",
+        "ok": true,
+        "detail": "Feed silence tested"
+      }
+    ],
+    "baselines": [
+      {
+        "baseline": "B1: Any KRI Red",
+        "verdicts": {
+          "SCN-1": "LATE",
+          "SCN-2": "LATE",
+          "SCN-3": "CORRECT_NO_ALERT",
+          "SCN-4": "MISS",
+          "SCN-5": "MISS"
+        },
+        "deciding_alert": {
+          "SCN-1": "2026-10-27",
+          "SCN-2": "2026-11-02",
+          "SCN-3": null,
+          "SCN-4": null,
+          "SCN-5": null
+        },
+        "passed": 1,
+        "alerting_system_days": 3
+      },
+      {
+        "baseline": "B2: Any Telemetry |z| > 3",
+        "verdicts": {
+          "SCN-1": "EARLY",
+          "SCN-2": "EARLY",
+          "SCN-3": "FALSE_ALERT",
+          "SCN-4": "EARLY",
+          "SCN-5": "EARLY"
+        },
+        "deciding_alert": {
+          "SCN-1": "2026-09-03",
+          "SCN-2": "2026-09-02",
+          "SCN-3": "2026-10-14",
+          "SCN-4": "2026-09-03",
+          "SCN-5": "2026-09-01"
+        },
+        "passed": 0,
+        "alerting_system_days": 305
+      },
+      {
+        "baseline": "B3: 7d Incidents+Issues >= 3",
+        "verdicts": {
+          "SCN-1": "EARLY",
+          "SCN-2": "HIT",
+          "SCN-3": "CORRECT_NO_ALERT",
+          "SCN-4": "MISS",
+          "SCN-5": "EARLY"
+        },
+        "deciding_alert": {
+          "SCN-1": "2026-09-09",
+          "SCN-2": "2026-10-29",
+          "SCN-3": null,
+          "SCN-4": null,
+          "SCN-5": "2026-10-25"
+        },
+        "passed": 2,
+        "alerting_system_days": 7
+      }
+    ],
+    "p_curves": {
+      "SCN-1": [
+        {
+          "date": "2026-10-08",
+          "p_mid": 0.092464,
+          "p_opt": 0.092464,
+          "p_pess": 0.092464,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-09",
+          "p_mid": 0.102877,
+          "p_opt": 0.102877,
+          "p_pess": 0.102877,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-10",
+          "p_mid": 0.114419,
+          "p_opt": 0.114419,
+          "p_pess": 0.114419,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-11",
+          "p_mid": 0.127144,
+          "p_opt": 0.127144,
+          "p_pess": 0.127144,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-12",
+          "p_mid": 0.503777,
+          "p_opt": 0.503777,
+          "p_pess": 0.503777,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-13",
+          "p_mid": 0.531269,
+          "p_opt": 0.531269,
+          "p_pess": 0.531269,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-14",
+          "p_mid": 0.605702,
+          "p_opt": 0.688235,
+          "p_pess": 0.605702,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-15",
+          "p_mid": 0.597447,
+          "p_opt": 0.680798,
+          "p_pess": 0.597447,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-16",
+          "p_mid": 0.589137,
+          "p_opt": 0.673267,
+          "p_pess": 0.589137,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-17",
+          "p_mid": 0.511848,
+          "p_opt": 0.601088,
+          "p_pess": 0.511848,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-18",
+          "p_mid": 0.807207,
+          "p_opt": 0.857485,
+          "p_pess": 0.807207,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-19",
+          "p_mid": 0.952239,
+          "p_opt": 0.972337,
+          "p_pess": 0.952239,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-20",
+          "p_mid": 0.961701,
+          "p_opt": 0.97791,
+          "p_pess": 0.961701,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-21",
+          "p_mid": 0.963742,
+          "p_opt": 0.983809,
+          "p_pess": 0.963742,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-22",
+          "p_mid": 0.96033,
+          "p_opt": 0.98463,
+          "p_pess": 0.96033,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-23",
+          "p_mid": 0.947793,
+          "p_opt": 0.98504,
+          "p_pess": 0.947793,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-24",
+          "p_mid": 0.953742,
+          "p_opt": 0.985011,
+          "p_pess": 0.953742,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-25",
+          "p_mid": 0.948597,
+          "p_opt": 0.984924,
+          "p_pess": 0.948597,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-26",
+          "p_mid": 0.951435,
+          "p_opt": 0.985787,
+          "p_pess": 0.951435,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-27",
+          "p_mid": 0.949243,
+          "p_opt": 0.985121,
+          "p_pess": 0.949243,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-28",
+          "p_mid": 0.931274,
+          "p_opt": 0.976056,
+          "p_pess": 0.931274,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-29",
+          "p_mid": 0.88285,
+          "p_opt": 0.962999,
+          "p_pess": 0.88285,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-30",
+          "p_mid": 0.881424,
+          "p_opt": 0.962507,
+          "p_pess": 0.881424,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-31",
+          "p_mid": 0.879567,
+          "p_opt": 0.961865,
+          "p_pess": 0.879567,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-01",
+          "p_mid": 0.877295,
+          "p_opt": 0.961077,
+          "p_pess": 0.877295,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-02",
+          "p_mid": 0.873074,
+          "p_opt": 0.955179,
+          "p_pess": 0.873074,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-03",
+          "p_mid": 0.85416,
+          "p_opt": 0.947768,
+          "p_pess": 0.85416,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-04",
+          "p_mid": 0.827774,
+          "p_opt": 0.93707,
+          "p_pess": 0.827774,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-05",
+          "p_mid": 0.801141,
+          "p_opt": 0.925824,
+          "p_pess": 0.801141,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-06",
+          "p_mid": 0.770752,
+          "p_opt": 0.912405,
+          "p_pess": 0.770752,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-07",
+          "p_mid": 0.736464,
+          "p_opt": 0.896458,
+          "p_pess": 0.736464,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-08",
+          "p_mid": 0.721306,
+          "p_opt": 0.889117,
+          "p_pess": 0.721306,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-09",
+          "p_mid": 0.66901,
+          "p_opt": 0.862298,
+          "p_pess": 0.66901,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-10",
+          "p_mid": 0.586681,
+          "p_opt": 0.814733,
+          "p_pess": 0.586681,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-11",
+          "p_mid": 0.552328,
+          "p_opt": 0.765537,
+          "p_pess": 0.552328,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-12",
+          "p_mid": 0.543291,
+          "p_opt": 0.758926,
+          "p_pess": 0.543291,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-13",
+          "p_mid": 0.237003,
+          "p_opt": 0.342814,
+          "p_pess": 0.237003,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-14",
+          "p_mid": 0.07007,
+          "p_opt": 0.112324,
+          "p_pess": 0.07007,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-15",
+          "p_mid": 0.083345,
+          "p_opt": 0.11,
+          "p_pess": 0.083345,
+          "state": "RESOLVING"
+        }
+      ],
+      "SCN-2": [
+        {
+          "date": "2026-10-15",
+          "p_mid": 0.01875,
+          "p_opt": 0.03259,
+          "p_pess": 0.01875,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-16",
+          "p_mid": 0.053706,
+          "p_opt": 0.090956,
+          "p_pess": 0.053706,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-17",
+          "p_mid": 0.060625,
+          "p_opt": 0.102156,
+          "p_pess": 0.060625,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-18",
+          "p_mid": 0.04771,
+          "p_opt": 0.117064,
+          "p_pess": 0.04771,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-19",
+          "p_mid": 0.04771,
+          "p_opt": 0.117064,
+          "p_pess": 0.04771,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-20",
+          "p_mid": 0.046231,
+          "p_opt": 0.113692,
+          "p_pess": 0.046231,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-21",
+          "p_mid": 0.044904,
+          "p_opt": 0.110653,
+          "p_pess": 0.044904,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-22",
+          "p_mid": 0.066347,
+          "p_opt": 0.15829,
+          "p_pess": 0.066347,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-23",
+          "p_mid": 0.02567,
+          "p_opt": 0.065179,
+          "p_pess": 0.02567,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-24",
+          "p_mid": 0.06836,
+          "p_opt": 0.138816,
+          "p_pess": 0.06836,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-25",
+          "p_mid": 0.249897,
+          "p_opt": 0.422588,
+          "p_pess": 0.249897,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-26",
+          "p_mid": 0.612274,
+          "p_opt": 0.735728,
+          "p_pess": 0.612274,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-27",
+          "p_mid": 0.49813,
+          "p_opt": 0.636341,
+          "p_pess": 0.49813,
+          "state": "WATCH"
+        },
+        {
+          "date": "2026-10-28",
+          "p_mid": 0.751846,
+          "p_opt": 0.795447,
+          "p_pess": 0.751846,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-29",
+          "p_mid": 0.885275,
+          "p_opt": 0.908292,
+          "p_pess": 0.885275,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-30",
+          "p_mid": 0.943953,
+          "p_opt": 0.943953,
+          "p_pess": 0.943953,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-10-31",
+          "p_mid": 0.95784,
+          "p_opt": 0.95784,
+          "p_pess": 0.95784,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-01",
+          "p_mid": 0.962905,
+          "p_opt": 0.962905,
+          "p_pess": 0.962905,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-02",
+          "p_mid": 0.987798,
+          "p_opt": 0.987798,
+          "p_pess": 0.987798,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-03",
+          "p_mid": 0.988521,
+          "p_opt": 0.988521,
+          "p_pess": 0.988521,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-04",
+          "p_mid": 0.983029,
+          "p_opt": 0.986728,
+          "p_pess": 0.983029,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-05",
+          "p_mid": 0.982086,
+          "p_opt": 0.985988,
+          "p_pess": 0.982086,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-06",
+          "p_mid": 0.9745,
+          "p_opt": 0.98002,
+          "p_pess": 0.9745,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-07",
+          "p_mid": 0.951436,
+          "p_opt": 0.961753,
+          "p_pess": 0.951436,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-08",
+          "p_mid": 0.947959,
+          "p_opt": 0.958983,
+          "p_pess": 0.947959,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-09",
+          "p_mid": 0.94416,
+          "p_opt": 0.955951,
+          "p_pess": 0.94416,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-10",
+          "p_mid": 0.952668,
+          "p_opt": 0.952668,
+          "p_pess": 0.952668,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-11",
+          "p_mid": 0.948529,
+          "p_opt": 0.948529,
+          "p_pess": 0.948529,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-12",
+          "p_mid": 0.936292,
+          "p_opt": 0.936292,
+          "p_pess": 0.936292,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-13",
+          "p_mid": 0.921732,
+          "p_opt": 0.921732,
+          "p_pess": 0.921732,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-14",
+          "p_mid": 0.903315,
+          "p_opt": 0.903315,
+          "p_pess": 0.903315,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-15",
+          "p_mid": 0.839599,
+          "p_opt": 0.839599,
+          "p_pess": 0.839599,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-16",
+          "p_mid": 0.775453,
+          "p_opt": 0.775453,
+          "p_pess": 0.775453,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-17",
+          "p_mid": 0.76404,
+          "p_opt": 0.76404,
+          "p_pess": 0.76404,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-18",
+          "p_mid": 0.752963,
+          "p_opt": 0.752963,
+          "p_pess": 0.752963,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-19",
+          "p_mid": 0.549319,
+          "p_opt": 0.549319,
+          "p_pess": 0.549319,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-20",
+          "p_mid": 0.232066,
+          "p_opt": 0.232066,
+          "p_pess": 0.232066,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-21",
+          "p_mid": 0.135512,
+          "p_opt": 0.135512,
+          "p_pess": 0.135512,
+          "state": "EMERGING"
+        },
+        {
+          "date": "2026-11-22",
+          "p_mid": 0.106261,
+          "p_opt": 0.106261,
+          "p_pess": 0.106261,
+          "state": "RESOLVING"
+        }
+      ],
+      "SCN-4": [
+        {
+          "date": "2026-09-09",
+          "p_mid": 0.017809,
+          "p_opt": 0.017809,
+          "p_pess": 0.017809,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-10",
+          "p_mid": 0.017707,
+          "p_opt": 0.017707,
+          "p_pess": 0.017707,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-11",
+          "p_mid": 0.017619,
+          "p_opt": 0.017619,
+          "p_pess": 0.017619,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-12",
+          "p_mid": 0.017537,
+          "p_opt": 0.017537,
+          "p_pess": 0.017537,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-13",
+          "p_mid": 0.01539,
+          "p_opt": 0.01539,
+          "p_pess": 0.01539,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-14",
+          "p_mid": 0.01533,
+          "p_opt": 0.01533,
+          "p_pess": 0.01533,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-15",
+          "p_mid": 0.008722,
+          "p_opt": 0.015275,
+          "p_pess": 0.008722,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-16",
+          "p_mid": 0.010487,
+          "p_opt": 0.018341,
+          "p_pess": 0.010487,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-17",
+          "p_mid": 0.0104,
+          "p_opt": 0.01819,
+          "p_pess": 0.0104,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-18",
+          "p_mid": 0.010319,
+          "p_opt": 0.018051,
+          "p_pess": 0.010319,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-19",
+          "p_mid": 0.010248,
+          "p_opt": 0.017927,
+          "p_pess": 0.010248,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-20",
+          "p_mid": 0.0116,
+          "p_opt": 0.015702,
+          "p_pess": 0.0116,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-21",
+          "p_mid": 0.011532,
+          "p_opt": 0.015612,
+          "p_pess": 0.011532,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-22",
+          "p_mid": 0.011472,
+          "p_opt": 0.01553,
+          "p_pess": 0.011472,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-23",
+          "p_mid": 0.013758,
+          "p_opt": 0.01861,
+          "p_pess": 0.013758,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-24",
+          "p_mid": 0.013626,
+          "p_opt": 0.018432,
+          "p_pess": 0.013626,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-25",
+          "p_mid": 0.013506,
+          "p_opt": 0.01827,
+          "p_pess": 0.013506,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-26",
+          "p_mid": 0.013398,
+          "p_opt": 0.018125,
+          "p_pess": 0.013398,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-27",
+          "p_mid": 0.011716,
+          "p_opt": 0.015859,
+          "p_pess": 0.011716,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-28",
+          "p_mid": 0.011638,
+          "p_opt": 0.015754,
+          "p_pess": 0.011638,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-29",
+          "p_mid": 0.011472,
+          "p_opt": 0.01553,
+          "p_pess": 0.011472,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-09-30",
+          "p_mid": 0.013758,
+          "p_opt": 0.01861,
+          "p_pess": 0.013758,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-01",
+          "p_mid": 0.013626,
+          "p_opt": 0.018432,
+          "p_pess": 0.013626,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-02",
+          "p_mid": 0.013506,
+          "p_opt": 0.01827,
+          "p_pess": 0.013506,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-03",
+          "p_mid": 0.013398,
+          "p_opt": 0.018125,
+          "p_pess": 0.013398,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-04",
+          "p_mid": 0.011716,
+          "p_opt": 0.015859,
+          "p_pess": 0.011716,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-05",
+          "p_mid": 0.011638,
+          "p_opt": 0.015754,
+          "p_pess": 0.011638,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-06",
+          "p_mid": 0.01553,
+          "p_opt": 0.01553,
+          "p_pess": 0.01553,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-07",
+          "p_mid": 0.027793,
+          "p_opt": 0.027793,
+          "p_pess": 0.027793,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-08",
+          "p_mid": 0.026615,
+          "p_opt": 0.026615,
+          "p_pess": 0.026615,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-09",
+          "p_mid": 0.025576,
+          "p_opt": 0.025576,
+          "p_pess": 0.025576,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-10",
+          "p_mid": 0.024657,
+          "p_opt": 0.024657,
+          "p_pess": 0.024657,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-11",
+          "p_mid": 0.023836,
+          "p_opt": 0.023836,
+          "p_pess": 0.023836,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-12",
+          "p_mid": 0.023111,
+          "p_opt": 0.023111,
+          "p_pess": 0.023111,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-13",
+          "p_mid": 0.015617,
+          "p_opt": 0.022291,
+          "p_pess": 0.015617,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-14",
+          "p_mid": 0.040556,
+          "p_opt": 0.327563,
+          "p_pess": 0.040556,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-15",
+          "p_mid": 0.031623,
+          "p_opt": 0.322464,
+          "p_pess": 0.031623,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-16",
+          "p_mid": 0.03056,
+          "p_opt": 0.317772,
+          "p_pess": 0.03056,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-17",
+          "p_mid": 0.029612,
+          "p_opt": 0.313538,
+          "p_pess": 0.029612,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-18",
+          "p_mid": 0.074704,
+          "p_opt": 0.813208,
+          "p_pess": 0.074704,
+          "state": "NEEDS_INVESTIGATION"
+        },
+        {
+          "date": "2026-10-19",
+          "p_mid": 0.073,
+          "p_opt": 0.621488,
+          "p_pess": 0.073,
+          "state": "NEEDS_INVESTIGATION"
+        },
+        {
+          "date": "2026-10-20",
+          "p_mid": 0.062986,
+          "p_opt": 0.581869,
+          "p_pess": 0.062986,
+          "state": "NEEDS_INVESTIGATION"
+        },
+        {
+          "date": "2026-10-21",
+          "p_mid": 0.117303,
+          "p_opt": 0.662199,
+          "p_pess": 0.117303,
+          "state": "RESOLVING"
+        },
+        {
+          "date": "2026-10-22",
+          "p_mid": 0.112212,
+          "p_opt": 0.56112,
+          "p_pess": 0.112212,
+          "state": "RESOLVING"
+        },
+        {
+          "date": "2026-10-23",
+          "p_mid": 0.107665,
+          "p_opt": 0.554767,
+          "p_pess": 0.107665,
+          "state": "RESOLVING"
+        },
+        {
+          "date": "2026-10-24",
+          "p_mid": 0.092266,
+          "p_opt": 0.548881,
+          "p_pess": 0.092266,
+          "state": "RESOLVING"
+        },
+        {
+          "date": "2026-10-25",
+          "p_mid": 0.08899,
+          "p_opt": 0.543467,
+          "p_pess": 0.08899,
+          "state": "CLOSED"
+        },
+        {
+          "date": "2026-10-26",
+          "p_mid": 0.086061,
+          "p_opt": 0.168186,
+          "p_pess": 0.086061,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-27",
+          "p_mid": 0.079147,
+          "p_opt": 0.155615,
+          "p_pess": 0.079147,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-28",
+          "p_mid": 0.119744,
+          "p_opt": 0.15847,
+          "p_pess": 0.119744,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-29",
+          "p_mid": 0.116795,
+          "p_opt": 0.154551,
+          "p_pess": 0.116795,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-30",
+          "p_mid": 0.114164,
+          "p_opt": 0.151,
+          "p_pess": 0.114164,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-10-31",
+          "p_mid": 0.082382,
+          "p_opt": 0.108765,
+          "p_pess": 0.082382,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-01",
+          "p_mid": 0.063769,
+          "p_opt": 0.084742,
+          "p_pess": 0.063769,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-02",
+          "p_mid": 0.062741,
+          "p_opt": 0.083406,
+          "p_pess": 0.062741,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-03",
+          "p_mid": 0.054758,
+          "p_opt": 0.072998,
+          "p_pess": 0.054758,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-04",
+          "p_mid": 0.052503,
+          "p_opt": 0.085134,
+          "p_pess": 0.052503,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-05",
+          "p_mid": 0.066479,
+          "p_opt": 0.083749,
+          "p_pess": 0.066479,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-06",
+          "p_mid": 0.065479,
+          "p_opt": 0.082511,
+          "p_pess": 0.065479,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-07",
+          "p_mid": 0.064576,
+          "p_opt": 0.081394,
+          "p_pess": 0.064576,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-08",
+          "p_mid": 0.013345,
+          "p_opt": 0.017064,
+          "p_pess": 0.013345,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-09",
+          "p_mid": 0.013169,
+          "p_opt": 0.01684,
+          "p_pess": 0.013169,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-10",
+          "p_mid": 0.012141,
+          "p_opt": 0.01553,
+          "p_pess": 0.012141,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-11",
+          "p_mid": 0.01861,
+          "p_opt": 0.01861,
+          "p_pess": 0.01861,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-12",
+          "p_mid": 0.018432,
+          "p_opt": 0.018432,
+          "p_pess": 0.018432,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-13",
+          "p_mid": 0.01827,
+          "p_opt": 0.01827,
+          "p_pess": 0.01827,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-14",
+          "p_mid": 0.018125,
+          "p_opt": 0.018125,
+          "p_pess": 0.018125,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-15",
+          "p_mid": 0.015859,
+          "p_opt": 0.015859,
+          "p_pess": 0.015859,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-16",
+          "p_mid": 0.015754,
+          "p_opt": 0.015754,
+          "p_pess": 0.015754,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-17",
+          "p_mid": 0.01553,
+          "p_opt": 0.01553,
+          "p_pess": 0.01553,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-18",
+          "p_mid": 0.01861,
+          "p_opt": 0.01861,
+          "p_pess": 0.01861,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-19",
+          "p_mid": 0.018432,
+          "p_opt": 0.018432,
+          "p_pess": 0.018432,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-20",
+          "p_mid": 0.01827,
+          "p_opt": 0.01827,
+          "p_pess": 0.01827,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-21",
+          "p_mid": 0.018125,
+          "p_opt": 0.018125,
+          "p_pess": 0.018125,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-22",
+          "p_mid": 0.015859,
+          "p_opt": 0.015859,
+          "p_pess": 0.015859,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-23",
+          "p_mid": 0.015754,
+          "p_opt": 0.015754,
+          "p_pess": 0.015754,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-24",
+          "p_mid": 0.01553,
+          "p_opt": 0.01553,
+          "p_pess": 0.01553,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-25",
+          "p_mid": 0.01861,
+          "p_opt": 0.01861,
+          "p_pess": 0.01861,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-26",
+          "p_mid": 0.018432,
+          "p_opt": 0.018432,
+          "p_pess": 0.018432,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-27",
+          "p_mid": 0.01827,
+          "p_opt": 0.01827,
+          "p_pess": 0.01827,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-28",
+          "p_mid": 0.018125,
+          "p_opt": 0.018125,
+          "p_pess": 0.018125,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-29",
+          "p_mid": 0.015859,
+          "p_opt": 0.015859,
+          "p_pess": 0.015859,
+          "state": "NONE"
+        },
+        {
+          "date": "2026-11-29",
+          "p_mid": 0.015754,
+          "p_opt": 0.015754,
+          "p_pess": 0.015754,
+          "state": "NONE"
+        }
+      ],
+      "SCN-5": [
+        {
+          "date": "2026-11-05",
+          "p_mid": 0.985828,
+          "p_opt": 0.985828,
+          "p_pess": 0.985828,
+          "state": "NOVEL_CANDIDATE"
+        },
+        {
+          "date": "2026-11-06",
+          "p_mid": 0.985229,
+          "p_opt": 0.985229,
+          "p_pess": 0.985229,
+          "state": "NOVEL_CANDIDATE"
+        },
+        {
+          "date": "2026-11-07",
+          "p_mid": 0.974892,
+          "p_opt": 0.974892,
+          "p_pess": 0.974892,
+          "state": "NOVEL_CANDIDATE"
+        },
+        {
+          "date": "2026-11-08",
+          "p_mid": 0.926732,
+          "p_opt": 0.926732,
+          "p_pess": 0.926732,
+          "state": "NOVEL_CANDIDATE"
+        }
+      ]
+    }
+  },
+  "markdown": "# RiskWeave Evaluation Report\n\n## Summary Metrics\n\n- **Scenarios Passed:** 5 / 5 (100.0%)\n- **False Alerts (EMERGING or NEEDS_INVESTIGATION):** 0\n- **Novel Patterns Raised:** 3, of which 2 are never mostly a planted novel story. Novel patterns are not counted as false alerts.\n- **Mean Lead Time (days):** 5.5\n- **Still EMERGING on the last day replayed:** 0\n- **Audit Hash Chain Valid:** `True`\n- **Determinism Hash:** `7715020e3e178048ef9d42fa827895bf0fb35d2c63d207cc77d85289fb3a924d`\n\n## Expected Outcomes vs Actual Results\n\n| Scenario | Outcome | Expected | Actual State | Window | Became Significant | Lead Time (d) | Verdict |\n|---|---|---|---|---|---|---|---|\n| SCN-1 (P0) | TRUE_EMERGENCE | FM-ATO:EMERGING | EMERGING | 2026-10-17 .. 2026-10-23 | 2026-10-18 | 7.0 | **HIT** |\n| SCN-2 (P1) | TRUE_EMERGENCE | FM-CAP:EMERGING | EMERGING | 2026-10-28 .. 2026-10-31 | 2026-10-28 | 4.0 | **HIT** |\n| SCN-3 (P0) | NO_EMERGENCE | NO_ALERT | NONE/WATCH | 2026-10-14 .. 2026-10-20 | - | - | **CORRECT_NO_ALERT** |\n| SCN-4 (P0) | AMBIGUOUS | FM-TPV:NEEDS_INVESTIGATION | NEEDS_INVESTIGATION | 2026-10-13 .. 2026-10-22 | 2026-10-18 | - | **CORRECT_AMBIGUOUS** |\n| SCN-5 (P1) | NOVEL | NOVEL_CANDIDATE | NOVEL_CANDIDATE | 2026-10-28 .. 2026-11-05 | 2026-11-05 | - | **HIT** |\n\n## Noise & False-Lead Checks (NL-1 .. NL-7)\n\n| Check | Status | Detail |\n|---|---|---|\n| NL-1 | PASS | No alert |\n| NL-2 | PASS | No alert |\n| NL-3 | PASS | No alert |\n| NL-4 | PASS | No alert |\n| NL-5 | PASS | No alert |\n| NL-6 | PASS | No alert |\n| NL-7 | PASS | Feed silence tested |\n\n## Comparison Against Simple Baselines\n\n| Approach | SCN-1 | SCN-2 | SCN-3 | SCN-4 | SCN-5 | Passed | Alerting system-days |\n|---|---|---|---|---|---|---|---|\n| RiskWeave | HIT | HIT | CORRECT_NO_ALERT | CORRECT_AMBIGUOUS | HIT | 5/5 | - |\n| B1: Any KRI Red | LATE | LATE | CORRECT_NO_ALERT | MISS | MISS | 1/5 | 3 |\n| B2: Any Telemetry \\|z\\| > 3 | EARLY | EARLY | FALSE_ALERT | EARLY | EARLY | 0/5 | 305 |\n| B3: 7d Incidents+Issues >= 3 | EARLY | HIT | CORRECT_NO_ALERT | MISS | EARLY | 2/5 | 7 |\n\nEvery baseline verdict is computed from that rule's own alerts. An alert counts for a scenario when it points at one of the scenario's expected systems or failure modes. A threshold rule has no \"needs investigation\" answer, so it cannot pass the ambiguous scenario. For the novel scenario a baseline only has to point at an affected system, which is easier than the rule RiskWeave must meet. The baselines are untuned.\n\n## Known Limitations\n\n- The novel scenario passes when a pattern is first made mostly (half or more) of the records planted for that story. Other novel patterns are not counted as false alerts.\n- Synthetic evaluation dataset reflects Meridian Digital Bank assumptions; production calibration requires historical backtesting via `scripts/calibrate.py` or RW-10 governed proposals.\n- Default configuration uses offline TF-IDF + domain lexicon (`LLM_PROVIDER=none`) so narratives are deterministic template summaries unless an external or local Ollama model is explicitly enabled.\n- Demo-grade header identity (`X-Actor` / `X-Role`) is documented for hackathon demonstration; production deployment requires enterprise SSO/OIDC and RBAC.\n- No scenario plants a true card-not-present fraud, defective-release or DDoS risk. Only the look-alike non-alert checks (NL-3, NL-5, NL-6) exercise those three failure modes, so their detection is untested.\n- The synthetic data has no transaction or authorisation aggregates by channel or region, which `Challenge_Overview.md` \u00a75 suggests.\n- Telemetry carries a single timestamp, so a reading is treated as known the moment it is measured. `Challenge_Overview.md` \u00a75 asks for separate event and observed timestamps; late-arriving telemetry is not modelled.\n- Business events, controls, control tests, security alerts and failure modes are fewer than the approximate sizes suggested in `Challenge_Overview.md` \u00a75 (counts in `docs/UNDERSTAND.md` \u00a713).\n"
+}
