@@ -18,5 +18,5 @@ COPY --from=web-builder /web/dist code/web/dist
 RUN useradd --uid 10001 --create-home app && mkdir -p /app/var && chown -R app:app /app/var
 USER app
 EXPOSE 8080
-HEALTHCHECK --interval=15s --timeout=3s --start-period=20s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=2)"]
-CMD ["sh", "-c", "exec uvicorn riskweave.main:app --host 0.0.0.0 --port ${APP_PORT:-8080}"]
+HEALTHCHECK --interval=15s --timeout=3s --start-period=20s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:%s/health' % (__import__('os').environ.get('PORT') or 8080), timeout=2)"]
+CMD ["sh", "-c", "exec uvicorn riskweave.main:app --host 0.0.0.0 --port ${PORT:-${APP_PORT:-8080}}"]
